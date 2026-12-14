@@ -1,0 +1,29 @@
+{
+ "area": "downtown",
+ "area_name": "Downtown & East Village",
+ "fetched": {
+  "encampments": "2026-11-12T19:57",
+  "snap": "2026-11-12T19:57",
+  "childcare": "2026-11-12T19:57",
+  "zori": "2026-11-12T19:57",
+  "zcta": "2026-11-12T19:58",
+  "rentals": "2026-11-12T19:58",
+  "osm": "2026-11-12T19:30",
+  "clinics": "2026-11-12T19:57",
+  "transit": "2026-11-12T19:57"
+ },
+ "counts": {
+  "encampments": 34560,
+  "encampments_from": "2024-11-12",
+  "encampments_to": "2026-11-11",
+  "snap": 67,
+  "childcare": 21,
+  "zori_zips": 75,
+  "zori_month": "2026-09-30",
+  "zcta": 4,
+  "restaurants": 391,
+  "meals": 1,
+  "clinics": 24,
+  "transit": 241
+ }
+}

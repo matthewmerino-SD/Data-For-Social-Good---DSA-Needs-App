@@ -1,0 +1,28 @@
+{
+  "households": 1171123,
+  "people": 3063166,
+  "tracts": 732,
+  "pumas": 22,
+  "short_households": 520257,
+  "short_people": 1459737,
+  "pct_short": 0.4442377103002844,
+  "pct_short_people": 0.47654518233749005,
+  "below_225fpl_people": 701356,
+  "hidden_households": 251637,
+  "hidden_people": 758381,
+  "extreme_households": 238646,
+  "crisis_households": 15913,
+  "near_miss_households": 51803,
+  "total_gap_billion": 25.02234290155,
+  "median_gap": 40593.350000000006,
+  "budget_shares": {
+    "Housing": 0.43025986253967996,
+    "Childcare": 0.04846260175128754,
+    "Transportation": 0.1660775847539058,
+    "Healthcare": 0.12614941701127008,
+    "Food": 0.11510513202868165,
+    "Other essentials": 0.10907294746633411,
+    "Broadband": 0.0048727262234292594
+  },
+  "poverty_measure": "2024 HHS poverty guidelines ($15,060 + $5,380 per extra person)"
+}

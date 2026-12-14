@@ -1,0 +1,13 @@
+# App
+streamlit>=1.46
+streamlit-folium>=0.22
+folium>=0.17
+plotly>=5.20
+pandas>=2.0
+numpy>=1.24
+anthropic>=0.40
+requests>=2.31
+
+# One-time setup: real map boundaries (scripts/fetch_boundaries.py)
+geopandas>=0.14
+shapely>=2.0

@@ -1,0 +1,242 @@
+{
+ "n": 1170888,
+ "missed_rate": 0.2149112468485457,
+ "baseline": 1.334267675196364,
+ "above_225": 1.6423017124668466,
+ "income_bands": [
+  {
+   "label": "225% to 300% of poverty line",
+   "n": 104332,
+   "missed_rate": 0.999108614806579,
+   "odds_ratio": null
+  },
+  {
+   "label": "300% to 400%",
+   "n": 132519,
+   "missed_rate": 0.8376836529101487,
+   "odds_ratio": 4.296701487765679
+  },
+  {
+   "label": "400% to 500%",
+   "n": 122598,
+   "missed_rate": 0.263658460986313,
+   "odds_ratio": 2.871709273414226
+  },
+  {
+   "label": "500% to 700%",
+   "n": 193060,
+   "missed_rate": 0.021055630373977,
+   "odds_ratio": 3.019014171566745
+  },
+  {
+   "label": "Above 700%",
+   "n": 349994,
+   "missed_rate": 0.0,
+   "odds_ratio": null
+  }
+ ],
+ "regions": [
+  {
+   "puma": "07301",
+   "name": "Oceanside City & Camp Pendleton",
+   "n": 62719,
+   "odds_ratio": 1.4865943945654858
+  },
+  {
+   "puma": "07302",
+   "name": "Fallbrook, Alpine & Valley Center",
+   "n": 43375,
+   "odds_ratio": 1.5450154634387778
+  },
+  {
+   "puma": "07306",
+   "name": "Escondido City (East)",
+   "n": 45192,
+   "odds_ratio": 1.1487118700353975
+  },
+  {
+   "puma": "07307",
+   "name": "Lakeside, Winter Gardens & Ramona",
+   "n": 38023,
+   "odds_ratio": 1.676339469766237
+  },
+  {
+   "puma": "07308",
+   "name": "San Diego (Northeast/Rancho Bernardo) & Poway Cities",
+   "n": 47841,
+   "odds_ratio": 1.08448615168052
+  },
+  {
+   "puma": "07310",
+   "name": "San Diego City (Southwest/Central Coastal)",
+   "n": 71794,
+   "odds_ratio": 1.481665945453232
+  },
+  {
+   "puma": "07311",
+   "name": "San Diego City (Northwest/Del Mar Mesa)",
+   "n": 43271,
+   "odds_ratio": 1.16603926649768
+  },
+  {
+   "puma": "07312",
+   "name": "San Diego City (Central/Mira Mesa & University Heights)",
+   "n": 41739,
+   "odds_ratio": 1.5584394002251238
+  },
+  {
+   "puma": "07313",
+   "name": "El Cajon & Santee Cities",
+   "n": 63071,
+   "odds_ratio": 1.1737041428084174
+  },
+  {
+   "puma": "07314",
+   "name": "San Diego (East Central/Navajo) & La Mesa Cities",
+   "n": 63515,
+   "odds_ratio": 1.1923031926404917
+  },
+  {
+   "puma": "07315",
+   "name": "San Diego City (Central/Clairemont & Kearny Mesa)",
+   "n": 68277,
+   "odds_ratio": 1.3069723700201477
+  },
+  {
+   "puma": "07316",
+   "name": "San Diego City (Central/Centre City & Balboa Park)",
+   "n": 92120,
+   "odds_ratio": 1.2394957016814296
+  },
+  {
+   "puma": "07317",
+   "name": "San Diego City (Central/Mid-City)",
+   "n": 61403,
+   "odds_ratio": 1.4941116184629628
+  },
+  {
+   "puma": "07322",
+   "name": "San Diego City (South/Otay Mesa & South Bay)",
+   "n": 40454,
+   "odds_ratio": 1.2902412065190065
+  },
+  {
+   "puma": "07323",
+   "name": "Vista City",
+   "n": 37669,
+   "odds_ratio": 1.2534671051054251
+  },
+  {
+   "puma": "07324",
+   "name": "Carlsbad City",
+   "n": 50165,
+   "odds_ratio": 1.3134229102089374
+  },
+  {
+   "puma": "07325",
+   "name": "San Marcos & Escondido (West) Cities",
+   "n": 44172,
+   "odds_ratio": 1.2924032289213503
+  },
+  {
+   "puma": "07326",
+   "name": "San Diego (Northwest/San Dieguito) & Encinitas Cities",
+   "n": 62661,
+   "odds_ratio": 1.3370300113253957
+  },
+  {
+   "puma": "07327",
+   "name": "San Diego City (Southeast/Encanto & Skyline)",
+   "n": 41741,
+   "odds_ratio": 1.3196446782546483
+  },
+  {
+   "puma": "07328",
+   "name": "Lemon Grove City, La Presa & Spring Valley",
+   "n": 42352,
+   "odds_ratio": 1.5954099580177716
+  },
+  {
+   "puma": "07329",
+   "name": "Sweetwater Region, Chula Vista City (East)",
+   "n": 52955,
+   "odds_ratio": 1.7297229867105102
+  },
+  {
+   "puma": "07330",
+   "name": "Chula Vista (West) & National City Cities",
+   "n": 56379,
+   "odds_ratio": 1.1176112390000092
+  }
+ ],
+ "adults": [
+  {
+   "label": "1 adult",
+   "n": 330934,
+   "odds_ratio": 1.053511186585113
+  },
+  {
+   "label": "2 adults",
+   "n": 601989,
+   "odds_ratio": 1.4704964040364148
+  },
+  {
+   "label": "3 or more adults",
+   "n": 237965,
+   "odds_ratio": 1.319031740655416
+  }
+ ],
+ "specs": [
+  {
+   "label": "Baseline: household makeup + region",
+   "odds_ratio": 1.334267675196364
+  },
+  {
+   "label": "Without region",
+   "odds_ratio": 1.3415629286368203
+  },
+  {
+   "label": "Adding income (log)",
+   "odds_ratio": 1.3388020481792104
+  },
+  {
+   "label": "Adding local rent level",
+   "odds_ratio": 1.326886525404347
+  },
+  {
+   "label": "Only households above 225% FPL",
+   "odds_ratio": 1.6423017124668466
+  }
+ ],
+ "bootstrap": {
+  "low": 1.3141332505560446,
+  "high": 1.360631648272279,
+  "draws": 60
+ },
+ "ml": {
+  "model": "Gradient boosting (HistGradientBoostingClassifier)",
+  "auc_gb": 0.6621434576568804,
+  "auc_lr": 0.6031327685287108,
+  "p_before": 0.21446896538967142,
+  "p_after": 0.2909807426031857,
+  "implied_odds_ratio": 1.5031596450535631,
+  "share_increase": 0.86836,
+  "by_kids": [
+   {
+    "label": "0 children 4-11 now",
+    "from": 0.19592009353040135,
+    "to": 0.2817705592185553
+   },
+   {
+    "label": "1 child 4-11 now",
+    "from": 0.30040349106708114,
+    "to": 0.3269425417444962
+   },
+   {
+    "label": "2 children 4-11 now",
+    "from": 0.3141832509591456,
+    "to": 0.35647977244832985
+   }
+  ]
+ }
+}

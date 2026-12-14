@@ -1,0 +1,179 @@
+{
+ "k": 5,
+ "silhouette": 0.226141877303502,
+ "silhouette_by_k": {
+  "3": 0.2614890503339291,
+  "4": 0.2574750031509598,
+  "5": 0.226141877303502,
+  "6": 0.21749905380529547,
+  "7": 0.2250006236704719
+ },
+ "stability_ari": 0.8722162143394006,
+ "features": {
+  "pct_short": "Households below budget",
+  "pct_hidden": "Hidden need (above 225% FPL)",
+  "pct_extreme": "More than 50% short",
+  "median_income": "Median household income",
+  "cost_index": "Cost of living (county = 100)",
+  "share_housing": "Housing share of budget",
+  "share_childcare": "Childcare share of budget",
+  "share_transp": "Transportation share of budget",
+  "pct_with_kids_under6": "Households with a child under 6",
+  "pct_housing_burden50": "Rent over half of income"
+ },
+ "county": {
+  "pct_short": 0.4460634053457636,
+  "pct_hidden": 0.21499954708076072,
+  "pct_extreme": 0.20379569404191858,
+  "median_income": 114879.49037138927,
+  "cost_index": 101.7961560903789,
+  "share_housing": 0.4264258450675822,
+  "share_childcare": 0.04838442041239411,
+  "share_transp": 0.16771734342993344,
+  "pct_with_kids_under6": 0.12922432880716922,
+  "pct_housing_burden50": 0.29864572261235156
+ },
+ "types": [
+  {
+   "key": "deep",
+   "name": "Deep need",
+   "color": "#b2182b",
+   "description": "Most households fall short, many by more than half, on the lowest incomes in the county.",
+   "help": "Cash aid, food and housing help, and enrollment in poverty programs most of them qualify for.",
+   "tracts": 127,
+   "households": 192705,
+   "short_households": 132226,
+   "hidden_households": 46976,
+   "profile": {
+    "pct_short": 0.6844222872236944,
+    "pct_hidden": 0.2423736302650837,
+    "pct_extreme": 0.37112984245721337,
+    "median_income": 63882.58267716535,
+    "cost_index": 94.29695088490502,
+    "share_housing": 0.39922987185697895,
+    "share_childcare": 0.06748386356850547,
+    "share_transp": 0.16169451354358863,
+    "pct_with_kids_under6": 0.16801189119147023,
+    "pct_housing_burden50": 0.49204617556327246
+   },
+   "top_areas": [
+    "Chula Vista (West) & National City Cities",
+    "El Cajon & Santee Cities",
+    "San Diego City (Southeast/Encanto & Skyline)"
+   ]
+  },
+  {
+   "key": "family",
+   "name": "Working families, hidden need",
+   "color": "#ef8a62",
+   "description": "Families with young children on middle incomes: the highest hidden need, missed by poverty cutoffs.",
+   "help": "Childcare subsidies, tax-credit help and programs whose income limits reach up to the living budget.",
+   "tracts": 178,
+   "households": 269554,
+   "short_households": 134911,
+   "hidden_households": 68750,
+   "profile": {
+    "pct_short": 0.5035982972858565,
+    "pct_hidden": 0.25698953109888834,
+    "pct_extreme": 0.20794414960341226,
+    "median_income": 99475.3595505618,
+    "cost_index": 98.12416166411788,
+    "share_housing": 0.40023506873878256,
+    "share_childcare": 0.05675699764442002,
+    "share_transp": 0.18131097062700172,
+    "pct_with_kids_under6": 0.15194673929627395,
+    "pct_housing_burden50": 0.304718732425894
+   },
+   "top_areas": [
+    "San Diego City (Southeast/Encanto & Skyline)",
+    "Oceanside City & Camp Pendleton",
+    "Vista City"
+   ]
+  },
+  {
+   "key": "urban",
+   "name": "Urban renters",
+   "color": "#7b4fb3",
+   "description": "Mostly adults without young children in central San Diego, where rent takes the biggest share.",
+   "help": "Rental assistance, eviction prevention and housing navigation.",
+   "tracts": 130,
+   "households": 239745,
+   "short_households": 100635,
+   "hidden_households": 47046,
+   "profile": {
+    "pct_short": 0.4178348624992001,
+    "pct_hidden": 0.19520849059582462,
+    "pct_extreme": 0.20614752467290662,
+    "median_income": 97693.13846153846,
+    "cost_index": 103.8355829272368,
+    "share_housing": 0.48092798043766527,
+    "share_childcare": 0.023079051348698927,
+    "share_transp": 0.13632316683690812,
+    "pct_with_kids_under6": 0.0597546751655154,
+    "pct_housing_burden50": 0.3282666771198545
+   },
+   "top_areas": [
+    "San Diego City (Central/Centre City & Balboa Park)",
+    "San Diego City (Southwest/Central Coastal)",
+    "San Diego City (Central/Mira Mesa & University Heights)"
+   ]
+  },
+  {
+   "key": "car",
+   "name": "Car-dependent suburbs and rural",
+   "color": "#2c7fb8",
+   "description": "Outer suburbs and back country where transportation takes the largest share of the budget.",
+   "help": "Transit passes, gas and car-repair aid, and services brought to residents (mobile clinics, pantries).",
+   "tracts": 132,
+   "households": 201908,
+   "short_households": 66943,
+   "hidden_households": 36465,
+   "profile": {
+    "pct_short": 0.3295085735306588,
+    "pct_hidden": 0.1806770404328275,
+    "pct_extreme": 0.12562008358112833,
+    "median_income": 137460.83333333334,
+    "cost_index": 98.12088127267563,
+    "share_housing": 0.38781742612616926,
+    "share_childcare": 0.05017591899020235,
+    "share_transp": 0.20153484144966827,
+    "pct_with_kids_under6": 0.13224400735813097,
+    "pct_housing_burden50": 0.17820286021755363
+   },
+   "top_areas": [
+    "Fallbrook, Alpine & Valley Center",
+    "El Cajon & Santee Cities",
+    "Lakeside, Winter Gardens & Ramona"
+   ]
+  },
+  {
+   "key": "coastal",
+   "name": "High-cost, higher-income",
+   "color": "#9e9e9e",
+   "description": "The highest incomes and costs; the lowest share short, but hidden need still appears in pockets.",
+   "help": "Targeted outreach to the families who are short, rather than area-wide programs.",
+   "tracts": 160,
+   "households": 267104,
+   "short_households": 85498,
+   "hidden_households": 52376,
+   "profile": {
+    "pct_short": 0.31195190288209723,
+    "pct_hidden": 0.190953812711593,
+    "pct_extreme": 0.12894307316759077,
+    "median_income": 167829.684375,
+    "cost_index": 113.20881144109728,
+    "share_housing": 0.46471884810776115,
+    "share_childcare": 0.04299237127416241,
+    "share_transp": 0.15498338701103295,
+    "pct_with_kids_under6": 0.12711087827480155,
+    "pct_housing_burden50": 0.2136762256033542
+   },
+   "top_areas": [
+    "San Diego (Northwest/San Dieguito) & Encinitas Cities",
+    "San Diego City (Southwest/Central Coastal)",
+    "San Diego City (Northwest/Del Mar Mesa)"
+   ]
+  }
+ ],
+ "tracts": 727
+}

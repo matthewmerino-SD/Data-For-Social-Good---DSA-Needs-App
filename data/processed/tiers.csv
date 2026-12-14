@@ -1,0 +1,3736 @@
+level,id,tier,households
+county,06073,Covered,599063
+county,06073,Crisis ($0 income),15913
+county,06073,Extremely short,222733
+county,06073,Near miss,51803
+county,06073,Short,281611
+puma,07301,Covered,25081
+puma,07301,Crisis ($0 income),804
+puma,07301,Extremely short,13971
+puma,07301,Near miss,3393
+puma,07301,Short,19470
+puma,07302,Covered,23244
+puma,07302,Crisis ($0 income),573
+puma,07302,Extremely short,7645
+puma,07302,Near miss,1788
+puma,07302,Short,10125
+puma,07306,Covered,19694
+puma,07306,Crisis ($0 income),945
+puma,07306,Extremely short,10509
+puma,07306,Near miss,1927
+puma,07306,Short,12143
+puma,07307,Covered,20069
+puma,07307,Crisis ($0 income),303
+puma,07307,Extremely short,6634
+puma,07307,Near miss,1578
+puma,07307,Short,9439
+puma,07308,Covered,30255
+puma,07308,Crisis ($0 income),351
+puma,07308,Extremely short,5386
+puma,07308,Near miss,2447
+puma,07308,Short,9402
+puma,07310,Covered,45927
+puma,07310,Crisis ($0 income),1072
+puma,07310,Extremely short,9333
+puma,07310,Near miss,2068
+puma,07310,Short,13394
+puma,07311,Covered,28940
+puma,07311,Crisis ($0 income),397
+puma,07311,Extremely short,5153
+puma,07311,Near miss,1539
+puma,07311,Short,7242
+puma,07312,Covered,21532
+puma,07312,Crisis ($0 income),1195
+puma,07312,Extremely short,8046
+puma,07312,Near miss,1862
+puma,07312,Short,9104
+puma,07313,Covered,27288
+puma,07313,Crisis ($0 income),757
+puma,07313,Extremely short,15923
+puma,07313,Near miss,2731
+puma,07313,Short,16372
+puma,07314,Covered,34164
+puma,07314,Crisis ($0 income),798
+puma,07314,Extremely short,10646
+puma,07314,Near miss,3268
+puma,07314,Short,14639
+puma,07315,Covered,38337
+puma,07315,Crisis ($0 income),1076
+puma,07315,Extremely short,11158
+puma,07315,Near miss,3088
+puma,07315,Short,14641
+puma,07316,Covered,52551
+puma,07316,Crisis ($0 income),1566
+puma,07316,Extremely short,17426
+puma,07316,Near miss,3460
+puma,07316,Short,17117
+puma,07317,Covered,26692
+puma,07317,Crisis ($0 income),1106
+puma,07317,Extremely short,15536
+puma,07317,Near miss,2996
+puma,07317,Short,15105
+puma,07322,Covered,15035
+puma,07322,Crisis ($0 income),572
+puma,07322,Extremely short,9736
+puma,07322,Near miss,1898
+puma,07322,Short,13213
+puma,07323,Covered,16728
+puma,07323,Crisis ($0 income),255
+puma,07323,Extremely short,7507
+puma,07323,Near miss,1630
+puma,07323,Short,11549
+puma,07324,Covered,29872
+puma,07324,Crisis ($0 income),764
+puma,07324,Extremely short,8144
+puma,07324,Near miss,2023
+puma,07324,Short,9377
+puma,07325,Covered,21958
+puma,07325,Crisis ($0 income),483
+puma,07325,Extremely short,9022
+puma,07325,Near miss,1887
+puma,07325,Short,10845
+puma,07326,Covered,41690
+puma,07326,Crisis ($0 income),508
+puma,07326,Extremely short,7520
+puma,07326,Near miss,2501
+puma,07326,Short,10499
+puma,07327,Covered,14318
+puma,07327,Crisis ($0 income),636
+puma,07327,Extremely short,10841
+puma,07327,Near miss,2260
+puma,07327,Short,13686
+puma,07328,Covered,21430
+puma,07328,Crisis ($0 income),337
+puma,07328,Extremely short,7302
+puma,07328,Near miss,2034
+puma,07328,Short,11249
+puma,07329,Covered,25856
+puma,07329,Crisis ($0 income),748
+puma,07329,Extremely short,8833
+puma,07329,Near miss,2934
+puma,07329,Short,14584
+puma,07330,Covered,18402
+puma,07330,Crisis ($0 income),667
+puma,07330,Extremely short,16462
+puma,07330,Near miss,2491
+puma,07330,Short,18416
+tract,06073000100,Covered,869
+tract,06073000100,Crisis ($0 income),1
+tract,06073000100,Extremely short,138
+tract,06073000100,Near miss,26
+tract,06073000100,Short,146
+tract,06073000201,Covered,782
+tract,06073000201,Crisis ($0 income),17
+tract,06073000201,Extremely short,216
+tract,06073000201,Near miss,36
+tract,06073000201,Short,129
+tract,06073000202,Covered,1560
+tract,06073000202,Crisis ($0 income),4
+tract,06073000202,Extremely short,315
+tract,06073000202,Near miss,77
+tract,06073000202,Short,282
+tract,06073000301,Covered,747
+tract,06073000301,Crisis ($0 income),25
+tract,06073000301,Extremely short,228
+tract,06073000301,Near miss,31
+tract,06073000301,Short,272
+tract,06073000302,Covered,1113
+tract,06073000302,Crisis ($0 income),45
+tract,06073000302,Extremely short,274
+tract,06073000302,Near miss,63
+tract,06073000302,Short,321
+tract,06073000400,Covered,1875
+tract,06073000400,Crisis ($0 income),12
+tract,06073000400,Extremely short,227
+tract,06073000400,Near miss,109
+tract,06073000400,Short,365
+tract,06073000500,Covered,1150
+tract,06073000500,Crisis ($0 income),8
+tract,06073000500,Extremely short,152
+tract,06073000500,Near miss,67
+tract,06073000500,Short,227
+tract,06073000600,Covered,1409
+tract,06073000600,Crisis ($0 income),20
+tract,06073000600,Extremely short,229
+tract,06073000600,Near miss,76
+tract,06073000600,Short,313
+tract,06073000700,Covered,1615
+tract,06073000700,Crisis ($0 income),38
+tract,06073000700,Extremely short,449
+tract,06073000700,Near miss,67
+tract,06073000700,Short,456
+tract,06073000800,Covered,1742
+tract,06073000800,Crisis ($0 income),52
+tract,06073000800,Extremely short,606
+tract,06073000800,Near miss,113
+tract,06073000800,Short,454
+tract,06073000901,Covered,1325
+tract,06073000901,Crisis ($0 income),26
+tract,06073000901,Extremely short,265
+tract,06073000901,Near miss,78
+tract,06073000901,Short,368
+tract,06073000902,Covered,882
+tract,06073000902,Crisis ($0 income),38
+tract,06073000902,Extremely short,381
+tract,06073000902,Near miss,39
+tract,06073000902,Short,198
+tract,06073001000,Covered,1755
+tract,06073001000,Crisis ($0 income),40
+tract,06073001000,Extremely short,327
+tract,06073001000,Near miss,123
+tract,06073001000,Short,479
+tract,06073001100,Covered,1078
+tract,06073001100,Crisis ($0 income),15
+tract,06073001100,Extremely short,235
+tract,06073001100,Near miss,69
+tract,06073001100,Short,349
+tract,06073001201,Covered,731
+tract,06073001201,Crisis ($0 income),23
+tract,06073001201,Extremely short,251
+tract,06073001201,Near miss,50
+tract,06073001201,Short,291
+tract,06073001202,Covered,1134
+tract,06073001202,Crisis ($0 income),30
+tract,06073001202,Extremely short,197
+tract,06073001202,Near miss,55
+tract,06073001202,Short,359
+tract,06073001301,Covered,1109
+tract,06073001301,Crisis ($0 income),3
+tract,06073001301,Extremely short,131
+tract,06073001301,Near miss,72
+tract,06073001301,Short,277
+tract,06073001302,Covered,1365
+tract,06073001302,Crisis ($0 income),22
+tract,06073001302,Extremely short,204
+tract,06073001302,Near miss,91
+tract,06073001302,Short,482
+tract,06073001400,Covered,1243
+tract,06073001400,Crisis ($0 income),21
+tract,06073001400,Extremely short,318
+tract,06073001400,Near miss,62
+tract,06073001400,Short,229
+tract,06073001500,Covered,1288
+tract,06073001500,Crisis ($0 income),14
+tract,06073001500,Extremely short,243
+tract,06073001500,Near miss,80
+tract,06073001500,Short,403
+tract,06073001600,Covered,857
+tract,06073001600,Crisis ($0 income),46
+tract,06073001600,Extremely short,633
+tract,06073001600,Near miss,107
+tract,06073001600,Short,705
+tract,06073001700,Covered,1383
+tract,06073001700,Crisis ($0 income),44
+tract,06073001700,Extremely short,493
+tract,06073001700,Near miss,94
+tract,06073001700,Short,496
+tract,06073001801,Covered,489
+tract,06073001801,Crisis ($0 income),8
+tract,06073001801,Extremely short,233
+tract,06073001801,Near miss,39
+tract,06073001801,Short,220
+tract,06073001802,Covered,1156
+tract,06073001802,Crisis ($0 income),9
+tract,06073001802,Extremely short,227
+tract,06073001802,Near miss,82
+tract,06073001802,Short,444
+tract,06073001900,Covered,1021
+tract,06073001900,Crisis ($0 income),14
+tract,06073001900,Extremely short,221
+tract,06073001900,Near miss,53
+tract,06073001900,Short,247
+tract,06073002001,Covered,1144
+tract,06073002001,Crisis ($0 income),8
+tract,06073002001,Extremely short,160
+tract,06073002001,Near miss,40
+tract,06073002001,Short,193
+tract,06073002002,Covered,880
+tract,06073002002,Crisis ($0 income),5
+tract,06073002002,Extremely short,98
+tract,06073002002,Near miss,38
+tract,06073002002,Short,137
+tract,06073002100,Covered,1488
+tract,06073002100,Crisis ($0 income),6
+tract,06073002100,Extremely short,255
+tract,06073002100,Near miss,196
+tract,06073002100,Short,648
+tract,06073002201,Covered,447
+tract,06073002201,Crisis ($0 income),24
+tract,06073002201,Extremely short,567
+tract,06073002201,Near miss,35
+tract,06073002201,Short,363
+tract,06073002202,Covered,477
+tract,06073002202,Crisis ($0 income),78
+tract,06073002202,Extremely short,591
+tract,06073002202,Near miss,70
+tract,06073002202,Short,385
+tract,06073002301,Covered,719
+tract,06073002301,Crisis ($0 income),29
+tract,06073002301,Extremely short,346
+tract,06073002301,Near miss,81
+tract,06073002301,Short,333
+tract,06073002302,Covered,601
+tract,06073002302,Crisis ($0 income),60
+tract,06073002302,Extremely short,804
+tract,06073002302,Near miss,75
+tract,06073002302,Short,497
+tract,06073002401,Covered,827
+tract,06073002401,Crisis ($0 income),6
+tract,06073002401,Extremely short,275
+tract,06073002401,Near miss,119
+tract,06073002401,Short,462
+tract,06073002402,Covered,514
+tract,06073002402,Crisis ($0 income),38
+tract,06073002402,Extremely short,545
+tract,06073002402,Near miss,97
+tract,06073002402,Short,541
+tract,06073002501,Covered,563
+tract,06073002501,Crisis ($0 income),18
+tract,06073002501,Extremely short,370
+tract,06073002501,Near miss,102
+tract,06073002501,Short,386
+tract,06073002502,Covered,1194
+tract,06073002502,Crisis ($0 income),30
+tract,06073002502,Extremely short,420
+tract,06073002502,Near miss,151
+tract,06073002502,Short,598
+tract,06073002601,Covered,445
+tract,06073002601,Crisis ($0 income),24
+tract,06073002601,Extremely short,591
+tract,06073002601,Near miss,85
+tract,06073002601,Short,466
+tract,06073002602,Covered,460
+tract,06073002602,Crisis ($0 income),5
+tract,06073002602,Extremely short,487
+tract,06073002602,Near miss,79
+tract,06073002602,Short,375
+tract,06073002702,Covered,920
+tract,06073002702,Crisis ($0 income),6
+tract,06073002702,Extremely short,390
+tract,06073002702,Near miss,128
+tract,06073002702,Short,576
+tract,06073002703,Covered,1017
+tract,06073002703,Crisis ($0 income),25
+tract,06073002703,Extremely short,525
+tract,06073002703,Near miss,91
+tract,06073002703,Short,678
+tract,06073002705,Covered,635
+tract,06073002705,Crisis ($0 income),29
+tract,06073002705,Extremely short,315
+tract,06073002705,Near miss,91
+tract,06073002705,Short,453
+tract,06073002707,Covered,448
+tract,06073002707,Crisis ($0 income),52
+tract,06073002707,Extremely short,660
+tract,06073002707,Near miss,64
+tract,06073002707,Short,392
+tract,06073002708,Covered,415
+tract,06073002708,Crisis ($0 income),95
+tract,06073002708,Extremely short,835
+tract,06073002708,Near miss,84
+tract,06073002708,Short,543
+tract,06073002709,Covered,329
+tract,06073002709,Crisis ($0 income),51
+tract,06073002709,Extremely short,443
+tract,06073002709,Near miss,59
+tract,06073002709,Short,310
+tract,06073002710,Covered,327
+tract,06073002710,Crisis ($0 income),18
+tract,06073002710,Extremely short,353
+tract,06073002710,Near miss,50
+tract,06073002710,Short,362
+tract,06073002711,Covered,374
+tract,06073002711,Crisis ($0 income),6
+tract,06073002711,Extremely short,267
+tract,06073002711,Near miss,59
+tract,06073002711,Short,333
+tract,06073002712,Covered,531
+tract,06073002712,Crisis ($0 income),46
+tract,06073002712,Extremely short,685
+tract,06073002712,Near miss,75
+tract,06073002712,Short,429
+tract,06073002801,Covered,279
+tract,06073002801,Crisis ($0 income),14
+tract,06073002801,Extremely short,132
+tract,06073002801,Near miss,10
+tract,06073002801,Short,80
+tract,06073002803,Covered,1454
+tract,06073002803,Crisis ($0 income),48
+tract,06073002803,Extremely short,402
+tract,06073002803,Near miss,148
+tract,06073002803,Short,524
+tract,06073002804,Covered,656
+tract,06073002804,Crisis ($0 income),58
+tract,06073002804,Extremely short,487
+tract,06073002804,Near miss,66
+tract,06073002804,Short,343
+tract,06073002902,Covered,1289
+tract,06073002902,Crisis ($0 income),39
+tract,06073002902,Extremely short,545
+tract,06073002902,Near miss,149
+tract,06073002902,Short,637
+tract,06073002903,Covered,757
+tract,06073002903,Crisis ($0 income),15
+tract,06073002903,Extremely short,273
+tract,06073002903,Near miss,92
+tract,06073002903,Short,459
+tract,06073002904,Covered,702
+tract,06073002904,Crisis ($0 income),91
+tract,06073002904,Extremely short,1049
+tract,06073002904,Near miss,87
+tract,06073002904,Short,622
+tract,06073002905,Covered,963
+tract,06073002905,Crisis ($0 income),32
+tract,06073002905,Extremely short,395
+tract,06073002905,Near miss,79
+tract,06073002905,Short,390
+tract,06073003001,Covered,546
+tract,06073003001,Crisis ($0 income),9
+tract,06073003001,Extremely short,221
+tract,06073003001,Near miss,55
+tract,06073003001,Short,355
+tract,06073003003,Covered,585
+tract,06073003003,Crisis ($0 income),37
+tract,06073003003,Extremely short,371
+tract,06073003003,Near miss,77
+tract,06073003003,Short,484
+tract,06073003004,Covered,423
+tract,06073003004,Crisis ($0 income),45
+tract,06073003004,Extremely short,451
+tract,06073003004,Near miss,70
+tract,06073003004,Short,495
+tract,06073003101,Covered,424
+tract,06073003101,Crisis ($0 income),14
+tract,06073003101,Extremely short,198
+tract,06073003101,Near miss,49
+tract,06073003101,Short,353
+tract,06073003103,Covered,723
+tract,06073003103,Crisis ($0 income),15
+tract,06073003103,Extremely short,327
+tract,06073003103,Near miss,95
+tract,06073003103,Short,571
+tract,06073003105,Covered,572
+tract,06073003105,Crisis ($0 income),6
+tract,06073003105,Extremely short,296
+tract,06073003105,Near miss,65
+tract,06073003105,Short,358
+tract,06073003107,Covered,718
+tract,06073003107,Crisis ($0 income),8
+tract,06073003107,Extremely short,258
+tract,06073003107,Near miss,107
+tract,06073003107,Short,439
+tract,06073003108,Covered,458
+tract,06073003108,Crisis ($0 income),6
+tract,06073003108,Extremely short,186
+tract,06073003108,Near miss,64
+tract,06073003108,Short,287
+tract,06073003109,Covered,464
+tract,06073003109,Crisis ($0 income),2
+tract,06073003109,Extremely short,97
+tract,06073003109,Near miss,52
+tract,06073003109,Short,272
+tract,06073003111,Covered,390
+tract,06073003111,Crisis ($0 income),65
+tract,06073003111,Extremely short,799
+tract,06073003111,Near miss,75
+tract,06073003111,Short,517
+tract,06073003112,Covered,436
+tract,06073003112,Crisis ($0 income),11
+tract,06073003112,Extremely short,227
+tract,06073003112,Near miss,80
+tract,06073003112,Short,433
+tract,06073003113,Covered,552
+tract,06073003113,Crisis ($0 income),26
+tract,06073003113,Extremely short,215
+tract,06073003113,Near miss,64
+tract,06073003113,Short,339
+tract,06073003114,Covered,372
+tract,06073003114,Crisis ($0 income),7
+tract,06073003114,Extremely short,116
+tract,06073003114,Near miss,66
+tract,06073003114,Short,309
+tract,06073003115,Covered,657
+tract,06073003115,Crisis ($0 income),34
+tract,06073003115,Extremely short,533
+tract,06073003115,Near miss,68
+tract,06073003115,Short,449
+tract,06073003201,Covered,449
+tract,06073003201,Crisis ($0 income),26
+tract,06073003201,Extremely short,420
+tract,06073003201,Near miss,71
+tract,06073003201,Short,565
+tract,06073003202,Covered,529
+tract,06073003202,Crisis ($0 income),2
+tract,06073003202,Extremely short,193
+tract,06073003202,Near miss,89
+tract,06073003202,Short,484
+tract,06073003204,Covered,549
+tract,06073003204,Crisis ($0 income),16
+tract,06073003204,Extremely short,208
+tract,06073003204,Near miss,47
+tract,06073003204,Short,279
+tract,06073003207,Covered,1160
+tract,06073003207,Crisis ($0 income),19
+tract,06073003207,Extremely short,254
+tract,06073003207,Near miss,133
+tract,06073003207,Short,716
+tract,06073003208,Covered,566
+tract,06073003208,Crisis ($0 income),26
+tract,06073003208,Extremely short,478
+tract,06073003208,Near miss,145
+tract,06073003208,Short,716
+tract,06073003209,Covered,568
+tract,06073003209,Crisis ($0 income),7
+tract,06073003209,Extremely short,437
+tract,06073003209,Near miss,105
+tract,06073003209,Short,655
+tract,06073003211,Covered,328
+tract,06073003211,Crisis ($0 income),11
+tract,06073003211,Extremely short,162
+tract,06073003211,Near miss,62
+tract,06073003211,Short,331
+tract,06073003212,Covered,342
+tract,06073003212,Crisis ($0 income),8
+tract,06073003212,Extremely short,264
+tract,06073003212,Near miss,73
+tract,06073003212,Short,355
+tract,06073003213,Covered,464
+tract,06073003213,Crisis ($0 income),1
+tract,06073003213,Extremely short,155
+tract,06073003213,Near miss,49
+tract,06073003213,Short,356
+tract,06073003214,Covered,544
+tract,06073003214,Crisis ($0 income),11
+tract,06073003214,Extremely short,365
+tract,06073003214,Near miss,91
+tract,06073003214,Short,576
+tract,06073003301,Covered,295
+tract,06073003301,Crisis ($0 income),19
+tract,06073003301,Extremely short,303
+tract,06073003301,Near miss,70
+tract,06073003301,Short,325
+tract,06073003303,Covered,430
+tract,06073003303,Crisis ($0 income),37
+tract,06073003303,Extremely short,418
+tract,06073003303,Near miss,76
+tract,06073003303,Short,453
+tract,06073003304,Covered,216
+tract,06073003304,Crisis ($0 income),31
+tract,06073003304,Extremely short,510
+tract,06073003304,Near miss,46
+tract,06073003304,Short,326
+tract,06073003305,Covered,354
+tract,06073003305,Crisis ($0 income),46
+tract,06073003305,Extremely short,684
+tract,06073003305,Near miss,51
+tract,06073003305,Short,524
+tract,06073003401,Covered,931
+tract,06073003401,Crisis ($0 income),29
+tract,06073003401,Extremely short,464
+tract,06073003401,Near miss,121
+tract,06073003401,Short,478
+tract,06073003403,Covered,293
+tract,06073003403,Crisis ($0 income),11
+tract,06073003403,Extremely short,269
+tract,06073003403,Near miss,52
+tract,06073003403,Short,373
+tract,06073003404,Covered,316
+tract,06073003404,Crisis ($0 income),12
+tract,06073003404,Extremely short,316
+tract,06073003404,Near miss,55
+tract,06073003404,Short,435
+tract,06073003501,Covered,245
+tract,06073003501,Crisis ($0 income),20
+tract,06073003501,Extremely short,366
+tract,06073003501,Near miss,55
+tract,06073003501,Short,318
+tract,06073003502,Covered,267
+tract,06073003502,Crisis ($0 income),37
+tract,06073003502,Extremely short,470
+tract,06073003502,Near miss,43
+tract,06073003502,Short,374
+tract,06073003601,Covered,256
+tract,06073003601,Crisis ($0 income),13
+tract,06073003601,Extremely short,201
+tract,06073003601,Near miss,36
+tract,06073003601,Short,242
+tract,06073003602,Covered,201
+tract,06073003602,Crisis ($0 income),16
+tract,06073003602,Extremely short,268
+tract,06073003602,Near miss,44
+tract,06073003602,Short,312
+tract,06073003603,Covered,335
+tract,06073003603,Crisis ($0 income),17
+tract,06073003603,Extremely short,267
+tract,06073003603,Near miss,60
+tract,06073003603,Short,305
+tract,06073003800,Extremely short,15
+tract,06073003901,Covered,335
+tract,06073003901,Crisis ($0 income),11
+tract,06073003901,Extremely short,421
+tract,06073003901,Near miss,46
+tract,06073003901,Short,257
+tract,06073003902,Covered,381
+tract,06073003902,Crisis ($0 income),36
+tract,06073003902,Extremely short,609
+tract,06073003902,Near miss,53
+tract,06073003902,Short,282
+tract,06073004000,Covered,331
+tract,06073004000,Crisis ($0 income),26
+tract,06073004000,Extremely short,477
+tract,06073004000,Near miss,32
+tract,06073004000,Short,318
+tract,06073004101,Covered,1074
+tract,06073004101,Crisis ($0 income),1
+tract,06073004101,Extremely short,234
+tract,06073004101,Near miss,63
+tract,06073004101,Short,863
+tract,06073004102,Covered,411
+tract,06073004102,Crisis ($0 income),20
+tract,06073004102,Extremely short,184
+tract,06073004102,Near miss,40
+tract,06073004102,Short,184
+tract,06073004200,Covered,1715
+tract,06073004200,Crisis ($0 income),15
+tract,06073004200,Extremely short,184
+tract,06073004200,Near miss,85
+tract,06073004200,Short,348
+tract,06073004300,Covered,1407
+tract,06073004300,Crisis ($0 income),14
+tract,06073004300,Extremely short,200
+tract,06073004300,Near miss,68
+tract,06073004300,Short,259
+tract,06073004400,Covered,1265
+tract,06073004400,Crisis ($0 income),17
+tract,06073004400,Extremely short,184
+tract,06073004400,Near miss,48
+tract,06073004400,Short,268
+tract,06073004501,Covered,934
+tract,06073004501,Crisis ($0 income),6
+tract,06073004501,Extremely short,119
+tract,06073004501,Near miss,100
+tract,06073004501,Short,381
+tract,06073004600,Covered,675
+tract,06073004600,Crisis ($0 income),16
+tract,06073004600,Extremely short,149
+tract,06073004600,Near miss,47
+tract,06073004600,Short,205
+tract,06073004700,Covered,372
+tract,06073004700,Crisis ($0 income),6
+tract,06073004700,Extremely short,100
+tract,06073004700,Near miss,35
+tract,06073004700,Short,200
+tract,06073004800,Covered,492
+tract,06073004800,Crisis ($0 income),47
+tract,06073004800,Extremely short,440
+tract,06073004800,Near miss,37
+tract,06073004800,Short,238
+tract,06073004900,Covered,431
+tract,06073004900,Crisis ($0 income),38
+tract,06073004900,Extremely short,755
+tract,06073004900,Near miss,47
+tract,06073004900,Short,327
+tract,06073005000,Covered,215
+tract,06073005000,Crisis ($0 income),13
+tract,06073005000,Extremely short,305
+tract,06073005000,Near miss,29
+tract,06073005000,Short,156
+tract,06073005101,Covered,823
+tract,06073005101,Crisis ($0 income),28
+tract,06073005101,Extremely short,441
+tract,06073005101,Near miss,95
+tract,06073005101,Short,402
+tract,06073005102,Covered,1643
+tract,06073005102,Crisis ($0 income),132
+tract,06073005102,Extremely short,816
+tract,06073005102,Near miss,178
+tract,06073005102,Short,750
+tract,06073005103,Covered,180
+tract,06073005103,Crisis ($0 income),38
+tract,06073005103,Extremely short,352
+tract,06073005103,Near miss,17
+tract,06073005103,Short,152
+tract,06073005201,Covered,1121
+tract,06073005201,Crisis ($0 income),44
+tract,06073005201,Extremely short,295
+tract,06073005201,Near miss,137
+tract,06073005201,Short,476
+tract,06073005202,Covered,977
+tract,06073005202,Crisis ($0 income),162
+tract,06073005202,Extremely short,1489
+tract,06073005202,Near miss,65
+tract,06073005202,Short,828
+tract,06073005301,Covered,1240
+tract,06073005301,Crisis ($0 income),59
+tract,06073005301,Extremely short,476
+tract,06073005301,Near miss,115
+tract,06073005301,Short,327
+tract,06073005302,Covered,644
+tract,06073005302,Crisis ($0 income),22
+tract,06073005302,Extremely short,437
+tract,06073005302,Near miss,70
+tract,06073005302,Short,239
+tract,06073005401,Covered,942
+tract,06073005401,Crisis ($0 income),13
+tract,06073005401,Extremely short,95
+tract,06073005401,Near miss,47
+tract,06073005401,Short,130
+tract,06073005402,Covered,1744
+tract,06073005402,Crisis ($0 income),48
+tract,06073005402,Extremely short,396
+tract,06073005402,Near miss,90
+tract,06073005402,Short,410
+tract,06073005403,Covered,988
+tract,06073005403,Crisis ($0 income),22
+tract,06073005403,Extremely short,188
+tract,06073005403,Near miss,52
+tract,06073005403,Short,297
+tract,06073005500,Covered,14
+tract,06073005601,Covered,814
+tract,06073005601,Crisis ($0 income),112
+tract,06073005601,Extremely short,797
+tract,06073005601,Near miss,26
+tract,06073005601,Short,197
+tract,06073005602,Covered,723
+tract,06073005602,Crisis ($0 income),11
+tract,06073005602,Extremely short,210
+tract,06073005602,Near miss,45
+tract,06073005602,Short,311
+tract,06073005700,Covered,378
+tract,06073005700,Crisis ($0 income),23
+tract,06073005700,Extremely short,237
+tract,06073005700,Near miss,69
+tract,06073005700,Short,309
+tract,06073005801,Covered,784
+tract,06073005801,Crisis ($0 income),19
+tract,06073005801,Extremely short,228
+tract,06073005801,Near miss,61
+tract,06073005801,Short,212
+tract,06073005802,Covered,1380
+tract,06073005802,Crisis ($0 income),14
+tract,06073005802,Extremely short,127
+tract,06073005802,Near miss,95
+tract,06073005802,Short,288
+tract,06073005900,Covered,1028
+tract,06073005900,Crisis ($0 income),4
+tract,06073005900,Extremely short,423
+tract,06073005900,Near miss,73
+tract,06073005900,Short,574
+tract,06073006000,Covered,1676
+tract,06073006000,Crisis ($0 income),80
+tract,06073006000,Extremely short,489
+tract,06073006000,Near miss,81
+tract,06073006000,Short,352
+tract,06073006100,Covered,642
+tract,06073006100,Crisis ($0 income),15
+tract,06073006100,Extremely short,168
+tract,06073006100,Near miss,30
+tract,06073006100,Short,177
+tract,06073006500,Covered,737
+tract,06073006500,Crisis ($0 income),64
+tract,06073006500,Extremely short,487
+tract,06073006500,Near miss,39
+tract,06073006500,Short,326
+tract,06073006600,Covered,164
+tract,06073006600,Crisis ($0 income),5
+tract,06073006600,Extremely short,80
+tract,06073006600,Near miss,31
+tract,06073006600,Short,197
+tract,06073006801,Covered,873
+tract,06073006801,Crisis ($0 income),21
+tract,06073006801,Extremely short,240
+tract,06073006801,Near miss,49
+tract,06073006801,Short,386
+tract,06073006802,Covered,1531
+tract,06073006802,Crisis ($0 income),35
+tract,06073006802,Extremely short,389
+tract,06073006802,Near miss,82
+tract,06073006802,Short,561
+tract,06073006900,Covered,1547
+tract,06073006900,Crisis ($0 income),7
+tract,06073006900,Extremely short,158
+tract,06073006900,Near miss,63
+tract,06073006900,Short,427
+tract,06073007002,Covered,925
+tract,06073007002,Crisis ($0 income),36
+tract,06073007002,Extremely short,99
+tract,06073007002,Near miss,26
+tract,06073007002,Short,165
+tract,06073007100,Covered,1301
+tract,06073007100,Crisis ($0 income),78
+tract,06073007100,Extremely short,334
+tract,06073007100,Near miss,46
+tract,06073007100,Short,345
+tract,06073007200,Covered,1208
+tract,06073007200,Crisis ($0 income),8
+tract,06073007200,Extremely short,161
+tract,06073007200,Near miss,33
+tract,06073007200,Short,177
+tract,06073007302,Covered,667
+tract,06073007302,Crisis ($0 income),14
+tract,06073007302,Extremely short,135
+tract,06073007302,Near miss,18
+tract,06073007302,Short,152
+tract,06073007303,Covered,580
+tract,06073007303,Crisis ($0 income),15
+tract,06073007303,Extremely short,101
+tract,06073007303,Near miss,28
+tract,06073007303,Short,194
+tract,06073007304,Covered,1256
+tract,06073007304,Crisis ($0 income),47
+tract,06073007304,Extremely short,298
+tract,06073007304,Near miss,48
+tract,06073007304,Short,414
+tract,06073007401,Covered,839
+tract,06073007401,Crisis ($0 income),19
+tract,06073007401,Extremely short,174
+tract,06073007401,Near miss,54
+tract,06073007401,Short,352
+tract,06073007402,Covered,1050
+tract,06073007402,Crisis ($0 income),47
+tract,06073007402,Extremely short,234
+tract,06073007402,Near miss,45
+tract,06073007402,Short,330
+tract,06073007501,Covered,1189
+tract,06073007501,Crisis ($0 income),35
+tract,06073007501,Extremely short,362
+tract,06073007501,Near miss,63
+tract,06073007501,Short,423
+tract,06073007502,Covered,985
+tract,06073007502,Crisis ($0 income),36
+tract,06073007502,Extremely short,233
+tract,06073007502,Near miss,62
+tract,06073007502,Short,365
+tract,06073007601,Covered,598
+tract,06073007601,Crisis ($0 income),41
+tract,06073007601,Extremely short,180
+tract,06073007601,Near miss,20
+tract,06073007601,Short,136
+tract,06073007602,Covered,750
+tract,06073007602,Crisis ($0 income),36
+tract,06073007602,Extremely short,108
+tract,06073007602,Near miss,12
+tract,06073007602,Short,145
+tract,06073007701,Covered,1296
+tract,06073007701,Crisis ($0 income),39
+tract,06073007701,Extremely short,205
+tract,06073007701,Near miss,64
+tract,06073007701,Short,403
+tract,06073007702,Covered,1054
+tract,06073007702,Crisis ($0 income),18
+tract,06073007702,Extremely short,233
+tract,06073007702,Near miss,40
+tract,06073007702,Short,485
+tract,06073007800,Covered,1534
+tract,06073007800,Crisis ($0 income),64
+tract,06073007800,Extremely short,423
+tract,06073007800,Near miss,91
+tract,06073007800,Short,631
+tract,06073007905,Covered,972
+tract,06073007905,Crisis ($0 income),21
+tract,06073007905,Extremely short,143
+tract,06073007905,Near miss,49
+tract,06073007905,Short,239
+tract,06073007907,Covered,1070
+tract,06073007907,Crisis ($0 income),50
+tract,06073007907,Extremely short,223
+tract,06073007907,Near miss,59
+tract,06073007907,Short,261
+tract,06073007908,Covered,953
+tract,06073007908,Crisis ($0 income),21
+tract,06073007908,Extremely short,224
+tract,06073007908,Near miss,65
+tract,06073007908,Short,394
+tract,06073007910,Covered,947
+tract,06073007910,Crisis ($0 income),34
+tract,06073007910,Extremely short,258
+tract,06073007910,Near miss,49
+tract,06073007910,Short,337
+tract,06073007911,Covered,934
+tract,06073007911,Crisis ($0 income),22
+tract,06073007911,Extremely short,208
+tract,06073007911,Near miss,30
+tract,06073007911,Short,186
+tract,06073007912,Covered,638
+tract,06073007912,Crisis ($0 income),8
+tract,06073007912,Extremely short,51
+tract,06073007912,Near miss,35
+tract,06073007912,Short,191
+tract,06073008002,Covered,743
+tract,06073008002,Crisis ($0 income),10
+tract,06073008002,Extremely short,95
+tract,06073008002,Near miss,28
+tract,06073008002,Short,152
+tract,06073008003,Covered,1556
+tract,06073008003,Crisis ($0 income),6
+tract,06073008003,Extremely short,140
+tract,06073008003,Near miss,25
+tract,06073008003,Short,160
+tract,06073008006,Covered,1380
+tract,06073008006,Crisis ($0 income),4
+tract,06073008006,Extremely short,149
+tract,06073008006,Near miss,44
+tract,06073008006,Short,295
+tract,06073008101,Covered,1073
+tract,06073008101,Crisis ($0 income),33
+tract,06073008101,Extremely short,196
+tract,06073008101,Near miss,46
+tract,06073008101,Short,412
+tract,06073008102,Covered,1067
+tract,06073008102,Crisis ($0 income),12
+tract,06073008102,Extremely short,93
+tract,06073008102,Near miss,26
+tract,06073008102,Short,193
+tract,06073008201,Covered,629
+tract,06073008201,Crisis ($0 income),7
+tract,06073008201,Extremely short,112
+tract,06073008201,Near miss,22
+tract,06073008201,Short,179
+tract,06073008202,Covered,421
+tract,06073008202,Crisis ($0 income),3
+tract,06073008202,Extremely short,65
+tract,06073008202,Near miss,15
+tract,06073008202,Short,154
+tract,06073008301,Covered,1017
+tract,06073008301,Extremely short,69
+tract,06073008301,Near miss,34
+tract,06073008301,Short,227
+tract,06073008303,Covered,998
+tract,06073008303,Crisis ($0 income),25
+tract,06073008303,Extremely short,135
+tract,06073008303,Near miss,21
+tract,06073008303,Short,161
+tract,06073008305,Covered,96
+tract,06073008305,Crisis ($0 income),32
+tract,06073008305,Extremely short,175
+tract,06073008305,Near miss,14
+tract,06073008305,Short,152
+tract,06073008306,Covered,755
+tract,06073008306,Crisis ($0 income),10
+tract,06073008306,Extremely short,126
+tract,06073008306,Near miss,47
+tract,06073008306,Short,150
+tract,06073008307,Covered,859
+tract,06073008307,Crisis ($0 income),17
+tract,06073008307,Extremely short,398
+tract,06073008307,Near miss,73
+tract,06073008307,Short,318
+tract,06073008310,Covered,1689
+tract,06073008310,Crisis ($0 income),11
+tract,06073008310,Extremely short,283
+tract,06073008310,Near miss,76
+tract,06073008310,Short,400
+tract,06073008311,Covered,916
+tract,06073008311,Crisis ($0 income),3
+tract,06073008311,Extremely short,91
+tract,06073008311,Near miss,20
+tract,06073008311,Short,58
+tract,06073008312,Covered,1062
+tract,06073008312,Crisis ($0 income),12
+tract,06073008312,Extremely short,202
+tract,06073008312,Near miss,56
+tract,06073008312,Short,346
+tract,06073008313,Covered,594
+tract,06073008313,Crisis ($0 income),4
+tract,06073008313,Extremely short,102
+tract,06073008313,Near miss,10
+tract,06073008313,Short,98
+tract,06073008324,Covered,2190
+tract,06073008324,Crisis ($0 income),36
+tract,06073008324,Extremely short,231
+tract,06073008324,Near miss,124
+tract,06073008324,Short,358
+tract,06073008327,Covered,1551
+tract,06073008327,Crisis ($0 income),15
+tract,06073008327,Extremely short,400
+tract,06073008327,Near miss,73
+tract,06073008327,Short,372
+tract,06073008328,Covered,1842
+tract,06073008328,Crisis ($0 income),61
+tract,06073008328,Extremely short,353
+tract,06073008328,Near miss,50
+tract,06073008328,Short,275
+tract,06073008330,Covered,1051
+tract,06073008330,Crisis ($0 income),9
+tract,06073008330,Extremely short,437
+tract,06073008330,Near miss,46
+tract,06073008330,Short,378
+tract,06073008331,Covered,723
+tract,06073008331,Crisis ($0 income),7
+tract,06073008331,Extremely short,70
+tract,06073008331,Near miss,26
+tract,06073008331,Short,121
+tract,06073008336,Covered,571
+tract,06073008336,Crisis ($0 income),5
+tract,06073008336,Extremely short,55
+tract,06073008336,Near miss,30
+tract,06073008336,Short,91
+tract,06073008337,Covered,1075
+tract,06073008337,Crisis ($0 income),6
+tract,06073008337,Extremely short,106
+tract,06073008337,Near miss,78
+tract,06073008337,Short,257
+tract,06073008339,Covered,324
+tract,06073008339,Crisis ($0 income),36
+tract,06073008339,Extremely short,213
+tract,06073008339,Near miss,34
+tract,06073008339,Short,163
+tract,06073008343,Covered,786
+tract,06073008343,Crisis ($0 income),67
+tract,06073008343,Extremely short,430
+tract,06073008343,Near miss,70
+tract,06073008343,Short,444
+tract,06073008344,Covered,820
+tract,06073008344,Crisis ($0 income),12
+tract,06073008344,Extremely short,132
+tract,06073008344,Near miss,43
+tract,06073008344,Short,182
+tract,06073008345,Covered,780
+tract,06073008345,Crisis ($0 income),22
+tract,06073008345,Extremely short,420
+tract,06073008345,Near miss,88
+tract,06073008345,Short,569
+tract,06073008346,Covered,1097
+tract,06073008346,Crisis ($0 income),21
+tract,06073008346,Extremely short,177
+tract,06073008346,Near miss,77
+tract,06073008346,Short,233
+tract,06073008347,Covered,1147
+tract,06073008347,Crisis ($0 income),26
+tract,06073008347,Extremely short,266
+tract,06073008347,Near miss,84
+tract,06073008347,Short,477
+tract,06073008348,Covered,1098
+tract,06073008348,Crisis ($0 income),9
+tract,06073008348,Extremely short,152
+tract,06073008348,Near miss,81
+tract,06073008348,Short,375
+tract,06073008349,Covered,617
+tract,06073008349,Crisis ($0 income),11
+tract,06073008349,Extremely short,189
+tract,06073008349,Near miss,54
+tract,06073008349,Short,233
+tract,06073008350,Covered,1320
+tract,06073008350,Crisis ($0 income),28
+tract,06073008350,Extremely short,274
+tract,06073008350,Near miss,102
+tract,06073008350,Short,493
+tract,06073008351,Covered,708
+tract,06073008351,Extremely short,229
+tract,06073008351,Near miss,77
+tract,06073008351,Short,400
+tract,06073008352,Covered,461
+tract,06073008352,Crisis ($0 income),10
+tract,06073008352,Extremely short,201
+tract,06073008352,Near miss,51
+tract,06073008352,Short,251
+tract,06073008353,Covered,946
+tract,06073008353,Crisis ($0 income),15
+tract,06073008353,Extremely short,165
+tract,06073008353,Near miss,83
+tract,06073008353,Short,317
+tract,06073008355,Covered,549
+tract,06073008355,Crisis ($0 income),10
+tract,06073008355,Extremely short,141
+tract,06073008355,Near miss,47
+tract,06073008355,Short,224
+tract,06073008356,Covered,773
+tract,06073008356,Crisis ($0 income),11
+tract,06073008356,Extremely short,202
+tract,06073008356,Near miss,72
+tract,06073008356,Short,309
+tract,06073008357,Covered,773
+tract,06073008357,Crisis ($0 income),9
+tract,06073008357,Extremely short,248
+tract,06073008357,Near miss,93
+tract,06073008357,Short,429
+tract,06073008358,Covered,890
+tract,06073008358,Crisis ($0 income),55
+tract,06073008358,Extremely short,410
+tract,06073008358,Near miss,59
+tract,06073008358,Short,534
+tract,06073008359,Covered,869
+tract,06073008359,Crisis ($0 income),23
+tract,06073008359,Extremely short,303
+tract,06073008359,Near miss,106
+tract,06073008359,Short,522
+tract,06073008360,Covered,1137
+tract,06073008360,Crisis ($0 income),32
+tract,06073008360,Extremely short,395
+tract,06073008360,Near miss,149
+tract,06073008360,Short,704
+tract,06073008361,Covered,955
+tract,06073008361,Crisis ($0 income),93
+tract,06073008361,Extremely short,262
+tract,06073008361,Near miss,25
+tract,06073008361,Short,223
+tract,06073008362,Covered,1057
+tract,06073008362,Crisis ($0 income),20
+tract,06073008362,Extremely short,192
+tract,06073008362,Near miss,45
+tract,06073008362,Short,267
+tract,06073008363,Covered,628
+tract,06073008363,Crisis ($0 income),146
+tract,06073008363,Extremely short,634
+tract,06073008363,Near miss,122
+tract,06073008363,Short,432
+tract,06073008364,Covered,1225
+tract,06073008364,Crisis ($0 income),99
+tract,06073008364,Extremely short,446
+tract,06073008364,Near miss,118
+tract,06073008364,Short,413
+tract,06073008365,Covered,701
+tract,06073008365,Crisis ($0 income),2
+tract,06073008365,Extremely short,135
+tract,06073008365,Near miss,18
+tract,06073008365,Short,74
+tract,06073008366,Covered,1886
+tract,06073008366,Crisis ($0 income),7
+tract,06073008366,Extremely short,100
+tract,06073008366,Near miss,100
+tract,06073008366,Short,320
+tract,06073008367,Covered,659
+tract,06073008367,Crisis ($0 income),15
+tract,06073008367,Extremely short,331
+tract,06073008367,Near miss,42
+tract,06073008367,Short,187
+tract,06073008368,Covered,1381
+tract,06073008368,Crisis ($0 income),13
+tract,06073008368,Extremely short,144
+tract,06073008368,Near miss,81
+tract,06073008368,Short,230
+tract,06073008369,Covered,1412
+tract,06073008369,Crisis ($0 income),25
+tract,06073008369,Extremely short,242
+tract,06073008369,Near miss,80
+tract,06073008369,Short,362
+tract,06073008370,Covered,1052
+tract,06073008370,Crisis ($0 income),13
+tract,06073008370,Extremely short,188
+tract,06073008370,Near miss,48
+tract,06073008370,Short,304
+tract,06073008371,Covered,1190
+tract,06073008371,Crisis ($0 income),6
+tract,06073008371,Extremely short,140
+tract,06073008371,Near miss,33
+tract,06073008371,Short,314
+tract,06073008372,Covered,932
+tract,06073008372,Crisis ($0 income),23
+tract,06073008372,Extremely short,163
+tract,06073008372,Near miss,37
+tract,06073008372,Short,197
+tract,06073008373,Covered,881
+tract,06073008373,Crisis ($0 income),16
+tract,06073008373,Extremely short,124
+tract,06073008373,Near miss,39
+tract,06073008373,Short,221
+tract,06073008374,Covered,963
+tract,06073008374,Crisis ($0 income),2
+tract,06073008374,Extremely short,47
+tract,06073008374,Near miss,34
+tract,06073008374,Short,177
+tract,06073008375,Covered,1278
+tract,06073008375,Crisis ($0 income),116
+tract,06073008375,Extremely short,471
+tract,06073008375,Near miss,72
+tract,06073008375,Short,255
+tract,06073008376,Covered,1687
+tract,06073008376,Crisis ($0 income),95
+tract,06073008376,Extremely short,421
+tract,06073008376,Near miss,138
+tract,06073008376,Short,504
+tract,06073008377,Covered,418
+tract,06073008377,Crisis ($0 income),49
+tract,06073008377,Extremely short,317
+tract,06073008377,Near miss,64
+tract,06073008377,Short,179
+tract,06073008378,Covered,153
+tract,06073008378,Crisis ($0 income),34
+tract,06073008378,Extremely short,110
+tract,06073008378,Near miss,8
+tract,06073008378,Short,86
+tract,06073008379,Covered,913
+tract,06073008379,Crisis ($0 income),143
+tract,06073008379,Extremely short,465
+tract,06073008379,Near miss,54
+tract,06073008379,Short,401
+tract,06073008380,Covered,1580
+tract,06073008380,Crisis ($0 income),25
+tract,06073008380,Extremely short,477
+tract,06073008380,Near miss,119
+tract,06073008380,Short,736
+tract,06073008381,Covered,718
+tract,06073008381,Crisis ($0 income),14
+tract,06073008381,Extremely short,96
+tract,06073008381,Near miss,42
+tract,06073008381,Short,151
+tract,06073008501,Covered,1297
+tract,06073008501,Crisis ($0 income),19
+tract,06073008501,Extremely short,297
+tract,06073008501,Near miss,100
+tract,06073008501,Short,455
+tract,06073008502,Covered,1358
+tract,06073008502,Crisis ($0 income),64
+tract,06073008502,Extremely short,464
+tract,06073008502,Near miss,92
+tract,06073008502,Short,583
+tract,06073008503,Covered,1837
+tract,06073008503,Crisis ($0 income),65
+tract,06073008503,Extremely short,506
+tract,06073008503,Near miss,110
+tract,06073008503,Short,602
+tract,06073008504,Covered,1389
+tract,06073008504,Crisis ($0 income),19
+tract,06073008504,Extremely short,353
+tract,06073008504,Near miss,92
+tract,06073008504,Short,447
+tract,06073008505,Covered,937
+tract,06073008505,Crisis ($0 income),44
+tract,06073008505,Extremely short,444
+tract,06073008505,Near miss,107
+tract,06073008505,Short,523
+tract,06073008506,Covered,1005
+tract,06073008506,Crisis ($0 income),23
+tract,06073008506,Extremely short,186
+tract,06073008506,Near miss,69
+tract,06073008506,Short,308
+tract,06073008507,Covered,1189
+tract,06073008507,Crisis ($0 income),50
+tract,06073008507,Extremely short,525
+tract,06073008507,Near miss,99
+tract,06073008507,Short,600
+tract,06073008509,Covered,1611
+tract,06073008509,Crisis ($0 income),36
+tract,06073008509,Extremely short,445
+tract,06073008509,Near miss,131
+tract,06073008509,Short,536
+tract,06073008510,Covered,1295
+tract,06073008510,Crisis ($0 income),34
+tract,06073008510,Extremely short,614
+tract,06073008510,Near miss,75
+tract,06073008510,Short,643
+tract,06073008511,Covered,1937
+tract,06073008511,Crisis ($0 income),13
+tract,06073008511,Extremely short,201
+tract,06073008511,Near miss,105
+tract,06073008511,Short,424
+tract,06073008512,Covered,1007
+tract,06073008512,Crisis ($0 income),19
+tract,06073008512,Extremely short,179
+tract,06073008512,Near miss,79
+tract,06073008512,Short,283
+tract,06073008513,Covered,829
+tract,06073008513,Crisis ($0 income),19
+tract,06073008513,Extremely short,78
+tract,06073008513,Near miss,56
+tract,06073008513,Short,181
+tract,06073008600,Covered,739
+tract,06073008600,Crisis ($0 income),53
+tract,06073008600,Extremely short,627
+tract,06073008600,Near miss,118
+tract,06073008600,Short,720
+tract,06073008701,Covered,532
+tract,06073008701,Crisis ($0 income),43
+tract,06073008701,Extremely short,253
+tract,06073008701,Near miss,60
+tract,06073008701,Short,313
+tract,06073008702,Covered,886
+tract,06073008702,Crisis ($0 income),31
+tract,06073008702,Extremely short,311
+tract,06073008702,Near miss,81
+tract,06073008702,Short,358
+tract,06073008800,Covered,833
+tract,06073008800,Crisis ($0 income),38
+tract,06073008800,Extremely short,593
+tract,06073008800,Near miss,60
+tract,06073008800,Short,484
+tract,06073008901,Covered,1250
+tract,06073008901,Crisis ($0 income),28
+tract,06073008901,Extremely short,450
+tract,06073008901,Near miss,135
+tract,06073008901,Short,708
+tract,06073008902,Covered,1265
+tract,06073008902,Crisis ($0 income),49
+tract,06073008902,Extremely short,337
+tract,06073008902,Near miss,114
+tract,06073008902,Short,389
+tract,06073009000,Covered,916
+tract,06073009000,Crisis ($0 income),28
+tract,06073009000,Extremely short,135
+tract,06073009000,Near miss,58
+tract,06073009000,Short,252
+tract,06073009101,Covered,1646
+tract,06073009101,Crisis ($0 income),9
+tract,06073009101,Extremely short,236
+tract,06073009101,Near miss,79
+tract,06073009101,Short,367
+tract,06073009102,Covered,923
+tract,06073009102,Crisis ($0 income),52
+tract,06073009102,Extremely short,402
+tract,06073009102,Near miss,150
+tract,06073009102,Short,538
+tract,06073009103,Covered,999
+tract,06073009103,Crisis ($0 income),9
+tract,06073009103,Extremely short,191
+tract,06073009103,Near miss,77
+tract,06073009103,Short,290
+tract,06073009104,Covered,786
+tract,06073009104,Crisis ($0 income),16
+tract,06073009104,Extremely short,83
+tract,06073009104,Near miss,47
+tract,06073009104,Short,195
+tract,06073009107,Covered,1328
+tract,06073009107,Crisis ($0 income),83
+tract,06073009107,Extremely short,524
+tract,06073009107,Near miss,94
+tract,06073009107,Short,407
+tract,06073009108,Covered,529
+tract,06073009108,Crisis ($0 income),20
+tract,06073009108,Extremely short,176
+tract,06073009108,Near miss,37
+tract,06073009108,Short,173
+tract,06073009109,Covered,18
+tract,06073009109,Short,1
+tract,06073009201,Covered,1017
+tract,06073009201,Crisis ($0 income),41
+tract,06073009201,Extremely short,496
+tract,06073009201,Near miss,90
+tract,06073009201,Short,676
+tract,06073009203,Covered,1554
+tract,06073009203,Crisis ($0 income),65
+tract,06073009203,Extremely short,372
+tract,06073009203,Near miss,90
+tract,06073009203,Short,412
+tract,06073009204,Covered,802
+tract,06073009204,Crisis ($0 income),7
+tract,06073009204,Extremely short,261
+tract,06073009204,Near miss,46
+tract,06073009204,Short,262
+tract,06073009301,Covered,823
+tract,06073009301,Crisis ($0 income),21
+tract,06073009301,Extremely short,360
+tract,06073009301,Near miss,87
+tract,06073009301,Short,549
+tract,06073009305,Covered,1488
+tract,06073009305,Crisis ($0 income),3
+tract,06073009305,Extremely short,228
+tract,06073009305,Near miss,128
+tract,06073009305,Short,504
+tract,06073009306,Covered,1438
+tract,06073009306,Crisis ($0 income),18
+tract,06073009306,Extremely short,191
+tract,06073009306,Near miss,108
+tract,06073009306,Short,447
+tract,06073009307,Covered,1926
+tract,06073009307,Crisis ($0 income),52
+tract,06073009307,Extremely short,327
+tract,06073009307,Near miss,116
+tract,06073009307,Short,290
+tract,06073009308,Covered,948
+tract,06073009308,Crisis ($0 income),5
+tract,06073009308,Extremely short,313
+tract,06073009308,Near miss,198
+tract,06073009308,Short,721
+tract,06073009400,Covered,102
+tract,06073009400,Extremely short,196
+tract,06073009400,Near miss,26
+tract,06073009400,Short,189
+tract,06073009502,Covered,994
+tract,06073009502,Crisis ($0 income),6
+tract,06073009502,Extremely short,198
+tract,06073009502,Near miss,49
+tract,06073009502,Short,306
+tract,06073009504,Covered,1609
+tract,06073009504,Crisis ($0 income),13
+tract,06073009504,Extremely short,234
+tract,06073009504,Near miss,104
+tract,06073009504,Short,395
+tract,06073009505,Covered,1657
+tract,06073009505,Crisis ($0 income),12
+tract,06073009505,Extremely short,321
+tract,06073009505,Near miss,123
+tract,06073009505,Short,698
+tract,06073009506,Covered,951
+tract,06073009506,Crisis ($0 income),11
+tract,06073009506,Extremely short,187
+tract,06073009506,Near miss,86
+tract,06073009506,Short,353
+tract,06073009507,Covered,710
+tract,06073009507,Crisis ($0 income),8
+tract,06073009507,Extremely short,261
+tract,06073009507,Near miss,91
+tract,06073009507,Short,432
+tract,06073009509,Covered,1462
+tract,06073009509,Crisis ($0 income),6
+tract,06073009509,Extremely short,315
+tract,06073009509,Near miss,133
+tract,06073009509,Short,603
+tract,06073009510,Covered,109
+tract,06073009510,Crisis ($0 income),24
+tract,06073009510,Extremely short,634
+tract,06073009510,Near miss,38
+tract,06073009510,Short,362
+tract,06073009511,Covered,130
+tract,06073009511,Crisis ($0 income),3
+tract,06073009511,Extremely short,464
+tract,06073009511,Near miss,29
+tract,06073009511,Short,344
+tract,06073009602,Covered,1023
+tract,06073009602,Crisis ($0 income),11
+tract,06073009602,Extremely short,184
+tract,06073009602,Near miss,83
+tract,06073009602,Short,355
+tract,06073009603,Covered,987
+tract,06073009603,Crisis ($0 income),151
+tract,06073009603,Extremely short,1299
+tract,06073009603,Near miss,205
+tract,06073009603,Short,907
+tract,06073009604,Covered,796
+tract,06073009604,Crisis ($0 income),24
+tract,06073009604,Extremely short,260
+tract,06073009604,Near miss,90
+tract,06073009604,Short,373
+tract,06073009703,Covered,764
+tract,06073009703,Crisis ($0 income),8
+tract,06073009703,Extremely short,178
+tract,06073009703,Near miss,40
+tract,06073009703,Short,250
+tract,06073009704,Covered,1783
+tract,06073009704,Crisis ($0 income),32
+tract,06073009704,Extremely short,231
+tract,06073009704,Near miss,134
+tract,06073009704,Short,639
+tract,06073009705,Covered,884
+tract,06073009705,Crisis ($0 income),18
+tract,06073009705,Extremely short,189
+tract,06073009705,Near miss,47
+tract,06073009705,Short,263
+tract,06073009706,Covered,1712
+tract,06073009706,Crisis ($0 income),8
+tract,06073009706,Extremely short,283
+tract,06073009706,Near miss,96
+tract,06073009706,Short,473
+tract,06073009801,Covered,1434
+tract,06073009801,Crisis ($0 income),18
+tract,06073009801,Extremely short,226
+tract,06073009801,Near miss,90
+tract,06073009801,Short,358
+tract,06073009802,Covered,1184
+tract,06073009802,Crisis ($0 income),14
+tract,06073009802,Extremely short,453
+tract,06073009802,Near miss,135
+tract,06073009802,Short,659
+tract,06073009804,Covered,1167
+tract,06073009804,Crisis ($0 income),6
+tract,06073009804,Extremely short,193
+tract,06073009804,Near miss,104
+tract,06073009804,Short,456
+tract,06073009805,Covered,1014
+tract,06073009805,Crisis ($0 income),22
+tract,06073009805,Extremely short,287
+tract,06073009805,Near miss,89
+tract,06073009805,Short,450
+tract,06073009901,Covered,9
+tract,06073010001,Covered,404
+tract,06073010001,Crisis ($0 income),8
+tract,06073010001,Extremely short,211
+tract,06073010001,Near miss,52
+tract,06073010001,Short,344
+tract,06073010003,Covered,665
+tract,06073010003,Crisis ($0 income),15
+tract,06073010003,Extremely short,336
+tract,06073010003,Near miss,82
+tract,06073010003,Short,441
+tract,06073010004,Covered,395
+tract,06073010004,Crisis ($0 income),7
+tract,06073010004,Extremely short,246
+tract,06073010004,Near miss,71
+tract,06073010004,Short,376
+tract,06073010005,Covered,550
+tract,06073010005,Crisis ($0 income),102
+tract,06073010005,Extremely short,1048
+tract,06073010005,Near miss,60
+tract,06073010005,Short,510
+tract,06073010009,Covered,412
+tract,06073010009,Crisis ($0 income),37
+tract,06073010009,Extremely short,392
+tract,06073010009,Near miss,64
+tract,06073010009,Short,534
+tract,06073010010,Covered,425
+tract,06073010010,Crisis ($0 income),20
+tract,06073010010,Extremely short,518
+tract,06073010010,Near miss,53
+tract,06073010010,Short,567
+tract,06073010011,Covered,474
+tract,06073010011,Crisis ($0 income),9
+tract,06073010011,Extremely short,206
+tract,06073010011,Near miss,51
+tract,06073010011,Short,320
+tract,06073010012,Covered,511
+tract,06073010012,Crisis ($0 income),18
+tract,06073010012,Extremely short,271
+tract,06073010012,Near miss,65
+tract,06073010012,Short,432
+tract,06073010013,Covered,308
+tract,06073010013,Crisis ($0 income),10
+tract,06073010013,Extremely short,514
+tract,06073010013,Near miss,73
+tract,06073010013,Short,675
+tract,06073010015,Covered,741
+tract,06073010015,Crisis ($0 income),7
+tract,06073010015,Extremely short,226
+tract,06073010015,Near miss,62
+tract,06073010015,Short,393
+tract,06073010017,Covered,827
+tract,06073010017,Crisis ($0 income),7
+tract,06073010017,Extremely short,264
+tract,06073010017,Near miss,118
+tract,06073010017,Short,605
+tract,06073010018,Covered,1145
+tract,06073010018,Crisis ($0 income),18
+tract,06073010018,Extremely short,283
+tract,06073010018,Near miss,105
+tract,06073010018,Short,614
+tract,06073010019,Covered,541
+tract,06073010019,Crisis ($0 income),5
+tract,06073010019,Extremely short,82
+tract,06073010019,Near miss,78
+tract,06073010019,Short,347
+tract,06073010103,Covered,635
+tract,06073010103,Crisis ($0 income),48
+tract,06073010103,Extremely short,638
+tract,06073010103,Near miss,85
+tract,06073010103,Short,778
+tract,06073010104,Covered,632
+tract,06073010104,Crisis ($0 income),16
+tract,06073010104,Extremely short,130
+tract,06073010104,Near miss,59
+tract,06073010104,Short,282
+tract,06073010106,Covered,346
+tract,06073010106,Crisis ($0 income),34
+tract,06073010106,Extremely short,459
+tract,06073010106,Near miss,53
+tract,06073010106,Short,436
+tract,06073010107,Covered,488
+tract,06073010107,Crisis ($0 income),12
+tract,06073010107,Extremely short,423
+tract,06073010107,Near miss,64
+tract,06073010107,Short,676
+tract,06073010109,Covered,438
+tract,06073010109,Extremely short,170
+tract,06073010109,Near miss,68
+tract,06073010109,Short,438
+tract,06073010110,Covered,480
+tract,06073010110,Crisis ($0 income),53
+tract,06073010110,Extremely short,690
+tract,06073010110,Near miss,83
+tract,06073010110,Short,691
+tract,06073010111,Covered,267
+tract,06073010111,Crisis ($0 income),4
+tract,06073010111,Extremely short,244
+tract,06073010111,Near miss,35
+tract,06073010111,Short,317
+tract,06073010112,Covered,246
+tract,06073010112,Crisis ($0 income),28
+tract,06073010112,Extremely short,529
+tract,06073010112,Near miss,68
+tract,06073010112,Short,620
+tract,06073010201,Covered,673
+tract,06073010201,Crisis ($0 income),9
+tract,06073010201,Extremely short,78
+tract,06073010201,Near miss,66
+tract,06073010201,Short,320
+tract,06073010202,Covered,820
+tract,06073010202,Crisis ($0 income),6
+tract,06073010202,Extremely short,123
+tract,06073010202,Near miss,73
+tract,06073010202,Short,336
+tract,06073010300,Covered,675
+tract,06073010300,Crisis ($0 income),24
+tract,06073010300,Extremely short,445
+tract,06073010300,Near miss,43
+tract,06073010300,Short,331
+tract,06073010401,Covered,326
+tract,06073010401,Crisis ($0 income),4
+tract,06073010401,Extremely short,136
+tract,06073010401,Near miss,32
+tract,06073010401,Short,317
+tract,06073010402,Covered,590
+tract,06073010402,Crisis ($0 income),34
+tract,06073010402,Extremely short,484
+tract,06073010402,Near miss,92
+tract,06073010402,Short,613
+tract,06073010501,Covered,375
+tract,06073010501,Crisis ($0 income),3
+tract,06073010501,Extremely short,59
+tract,06073010501,Near miss,15
+tract,06073010501,Short,97
+tract,06073010502,Covered,646
+tract,06073010502,Crisis ($0 income),34
+tract,06073010502,Extremely short,531
+tract,06073010502,Near miss,128
+tract,06073010502,Short,803
+tract,06073010601,Covered,638
+tract,06073010601,Crisis ($0 income),10
+tract,06073010601,Extremely short,92
+tract,06073010601,Near miss,34
+tract,06073010601,Short,151
+tract,06073010800,Covered,581
+tract,06073010800,Crisis ($0 income),9
+tract,06073010800,Extremely short,77
+tract,06073010800,Near miss,50
+tract,06073010800,Short,249
+tract,06073010900,Covered,385
+tract,06073010900,Crisis ($0 income),3
+tract,06073010900,Extremely short,114
+tract,06073010900,Near miss,27
+tract,06073010900,Short,89
+tract,06073011000,Covered,702
+tract,06073011000,Crisis ($0 income),4
+tract,06073011000,Extremely short,398
+tract,06073011000,Near miss,59
+tract,06073011000,Short,262
+tract,06073011100,Covered,818
+tract,06073011100,Crisis ($0 income),22
+tract,06073011100,Extremely short,301
+tract,06073011100,Near miss,59
+tract,06073011100,Short,381
+tract,06073011300,Covered,17
+tract,06073011300,Extremely short,9
+tract,06073011300,Near miss,5
+tract,06073011300,Short,19
+tract,06073011601,Covered,544
+tract,06073011601,Crisis ($0 income),25
+tract,06073011601,Extremely short,467
+tract,06073011601,Near miss,91
+tract,06073011601,Short,539
+tract,06073011602,Covered,335
+tract,06073011602,Crisis ($0 income),21
+tract,06073011602,Extremely short,352
+tract,06073011602,Near miss,61
+tract,06073011602,Short,545
+tract,06073011700,Covered,645
+tract,06073011700,Crisis ($0 income),42
+tract,06073011700,Extremely short,968
+tract,06073011700,Near miss,107
+tract,06073011700,Short,885
+tract,06073011801,Covered,413
+tract,06073011801,Crisis ($0 income),22
+tract,06073011801,Extremely short,344
+tract,06073011801,Near miss,47
+tract,06073011801,Short,274
+tract,06073011802,Covered,455
+tract,06073011802,Crisis ($0 income),51
+tract,06073011802,Extremely short,751
+tract,06073011802,Near miss,90
+tract,06073011802,Short,698
+tract,06073011902,Covered,828
+tract,06073011902,Crisis ($0 income),8
+tract,06073011902,Extremely short,377
+tract,06073011902,Near miss,72
+tract,06073011902,Short,614
+tract,06073012002,Covered,268
+tract,06073012002,Crisis ($0 income),47
+tract,06073012002,Extremely short,538
+tract,06073012002,Near miss,45
+tract,06073012002,Short,406
+tract,06073012003,Covered,380
+tract,06073012003,Crisis ($0 income),8
+tract,06073012003,Extremely short,149
+tract,06073012003,Near miss,46
+tract,06073012003,Short,287
+tract,06073012101,Covered,323
+tract,06073012101,Crisis ($0 income),9
+tract,06073012101,Extremely short,150
+tract,06073012101,Near miss,36
+tract,06073012101,Short,179
+tract,06073012102,Covered,344
+tract,06073012102,Crisis ($0 income),1
+tract,06073012102,Extremely short,235
+tract,06073012102,Near miss,49
+tract,06073012102,Short,281
+tract,06073012200,Covered,276
+tract,06073012200,Crisis ($0 income),10
+tract,06073012200,Extremely short,290
+tract,06073012200,Near miss,45
+tract,06073012200,Short,323
+tract,06073012302,Covered,192
+tract,06073012302,Crisis ($0 income),18
+tract,06073012302,Extremely short,271
+tract,06073012302,Near miss,46
+tract,06073012302,Short,247
+tract,06073012303,Covered,443
+tract,06073012303,Crisis ($0 income),21
+tract,06073012303,Extremely short,323
+tract,06073012303,Near miss,65
+tract,06073012303,Short,340
+tract,06073012304,Covered,748
+tract,06073012304,Crisis ($0 income),10
+tract,06073012304,Extremely short,290
+tract,06073012304,Near miss,61
+tract,06073012304,Short,417
+tract,06073012401,Covered,477
+tract,06073012401,Crisis ($0 income),6
+tract,06073012401,Extremely short,302
+tract,06073012401,Near miss,52
+tract,06073012401,Short,361
+tract,06073012402,Covered,632
+tract,06073012402,Crisis ($0 income),13
+tract,06073012402,Extremely short,558
+tract,06073012402,Near miss,63
+tract,06073012402,Short,652
+tract,06073012501,Covered,305
+tract,06073012501,Crisis ($0 income),44
+tract,06073012501,Extremely short,620
+tract,06073012501,Near miss,50
+tract,06073012501,Short,478
+tract,06073012502,Covered,492
+tract,06073012502,Crisis ($0 income),20
+tract,06073012502,Extremely short,454
+tract,06073012502,Near miss,65
+tract,06073012502,Short,665
+tract,06073012600,Covered,517
+tract,06073012600,Crisis ($0 income),32
+tract,06073012600,Extremely short,501
+tract,06073012600,Near miss,57
+tract,06073012600,Short,419
+tract,06073012700,Covered,485
+tract,06073012700,Crisis ($0 income),17
+tract,06073012700,Extremely short,490
+tract,06073012700,Near miss,78
+tract,06073012700,Short,618
+tract,06073012800,Covered,536
+tract,06073012800,Crisis ($0 income),10
+tract,06073012800,Extremely short,280
+tract,06073012800,Near miss,62
+tract,06073012800,Short,442
+tract,06073012900,Covered,578
+tract,06073012900,Crisis ($0 income),8
+tract,06073012900,Extremely short,184
+tract,06073012900,Near miss,50
+tract,06073012900,Short,304
+tract,06073013000,Covered,567
+tract,06073013000,Crisis ($0 income),19
+tract,06073013000,Extremely short,603
+tract,06073013000,Near miss,78
+tract,06073013000,Short,605
+tract,06073013102,Covered,610
+tract,06073013102,Crisis ($0 income),13
+tract,06073013102,Extremely short,550
+tract,06073013102,Near miss,93
+tract,06073013102,Short,827
+tract,06073013103,Covered,200
+tract,06073013103,Crisis ($0 income),5
+tract,06073013103,Extremely short,211
+tract,06073013103,Near miss,29
+tract,06073013103,Short,284
+tract,06073013104,Covered,455
+tract,06073013104,Crisis ($0 income),3
+tract,06073013104,Extremely short,625
+tract,06073013104,Near miss,66
+tract,06073013104,Short,656
+tract,06073013203,Covered,613
+tract,06073013203,Crisis ($0 income),18
+tract,06073013203,Extremely short,658
+tract,06073013203,Near miss,89
+tract,06073013203,Short,734
+tract,06073013204,Covered,337
+tract,06073013204,Crisis ($0 income),17
+tract,06073013204,Extremely short,404
+tract,06073013204,Near miss,54
+tract,06073013204,Short,453
+tract,06073013205,Covered,185
+tract,06073013205,Crisis ($0 income),6
+tract,06073013205,Extremely short,278
+tract,06073013205,Near miss,35
+tract,06073013205,Short,198
+tract,06073013206,Covered,506
+tract,06073013206,Crisis ($0 income),27
+tract,06073013206,Extremely short,810
+tract,06073013206,Near miss,76
+tract,06073013206,Short,728
+tract,06073013301,Covered,657
+tract,06073013301,Crisis ($0 income),24
+tract,06073013301,Extremely short,368
+tract,06073013301,Near miss,89
+tract,06073013301,Short,465
+tract,06073013302,Covered,548
+tract,06073013302,Crisis ($0 income),4
+tract,06073013302,Extremely short,373
+tract,06073013302,Near miss,78
+tract,06073013302,Short,466
+tract,06073013303,Covered,366
+tract,06073013303,Crisis ($0 income),13
+tract,06073013303,Extremely short,518
+tract,06073013303,Near miss,53
+tract,06073013303,Short,488
+tract,06073013306,Covered,370
+tract,06073013306,Crisis ($0 income),8
+tract,06073013306,Extremely short,305
+tract,06073013306,Near miss,62
+tract,06073013306,Short,398
+tract,06073013307,Covered,348
+tract,06073013307,Crisis ($0 income),8
+tract,06073013307,Extremely short,504
+tract,06073013307,Near miss,47
+tract,06073013307,Short,353
+tract,06073013308,Covered,297
+tract,06073013308,Extremely short,278
+tract,06073013308,Near miss,66
+tract,06073013308,Short,422
+tract,06073013309,Covered,1060
+tract,06073013309,Crisis ($0 income),15
+tract,06073013309,Extremely short,245
+tract,06073013309,Near miss,121
+tract,06073013309,Short,450
+tract,06073013312,Covered,436
+tract,06073013312,Crisis ($0 income),5
+tract,06073013312,Extremely short,201
+tract,06073013312,Near miss,44
+tract,06073013312,Short,211
+tract,06073013315,Covered,554
+tract,06073013315,Crisis ($0 income),10
+tract,06073013315,Extremely short,199
+tract,06073013315,Near miss,72
+tract,06073013315,Short,374
+tract,06073013316,Covered,876
+tract,06073013316,Crisis ($0 income),42
+tract,06073013316,Extremely short,529
+tract,06073013316,Near miss,124
+tract,06073013316,Short,657
+tract,06073013317,Covered,2271
+tract,06073013317,Crisis ($0 income),141
+tract,06073013317,Extremely short,1011
+tract,06073013317,Near miss,304
+tract,06073013317,Short,1566
+tract,06073013318,Covered,907
+tract,06073013318,Crisis ($0 income),13
+tract,06073013318,Extremely short,265
+tract,06073013318,Near miss,124
+tract,06073013318,Short,820
+tract,06073013319,Covered,1436
+tract,06073013319,Crisis ($0 income),35
+tract,06073013319,Extremely short,630
+tract,06073013319,Near miss,181
+tract,06073013319,Short,946
+tract,06073013320,Covered,598
+tract,06073013320,Crisis ($0 income),26
+tract,06073013320,Extremely short,393
+tract,06073013320,Near miss,132
+tract,06073013320,Short,714
+tract,06073013321,Covered,968
+tract,06073013321,Crisis ($0 income),7
+tract,06073013321,Extremely short,463
+tract,06073013321,Near miss,126
+tract,06073013321,Short,579
+tract,06073013322,Covered,518
+tract,06073013322,Crisis ($0 income),5
+tract,06073013322,Extremely short,186
+tract,06073013322,Near miss,75
+tract,06073013322,Short,324
+tract,06073013323,Covered,1016
+tract,06073013323,Crisis ($0 income),24
+tract,06073013323,Extremely short,321
+tract,06073013323,Near miss,105
+tract,06073013323,Short,614
+tract,06073013324,Covered,325
+tract,06073013324,Crisis ($0 income),4
+tract,06073013324,Extremely short,146
+tract,06073013324,Near miss,69
+tract,06073013324,Short,366
+tract,06073013325,Covered,588
+tract,06073013325,Crisis ($0 income),81
+tract,06073013325,Extremely short,675
+tract,06073013325,Near miss,97
+tract,06073013325,Short,509
+tract,06073013326,Covered,816
+tract,06073013326,Extremely short,24
+tract,06073013326,Near miss,65
+tract,06073013326,Short,231
+tract,06073013327,Covered,1020
+tract,06073013327,Crisis ($0 income),44
+tract,06073013327,Extremely short,199
+tract,06073013327,Near miss,69
+tract,06073013327,Short,381
+tract,06073013401,Covered,782
+tract,06073013401,Crisis ($0 income),16
+tract,06073013401,Extremely short,219
+tract,06073013401,Near miss,60
+tract,06073013401,Short,291
+tract,06073013409,Covered,1001
+tract,06073013409,Crisis ($0 income),35
+tract,06073013409,Extremely short,242
+tract,06073013409,Near miss,117
+tract,06073013409,Short,578
+tract,06073013411,Covered,1033
+tract,06073013411,Crisis ($0 income),12
+tract,06073013411,Extremely short,162
+tract,06073013411,Near miss,66
+tract,06073013411,Short,380
+tract,06073013412,Covered,998
+tract,06073013412,Crisis ($0 income),29
+tract,06073013412,Extremely short,232
+tract,06073013412,Near miss,123
+tract,06073013412,Short,427
+tract,06073013414,Covered,1674
+tract,06073013414,Crisis ($0 income),36
+tract,06073013414,Extremely short,225
+tract,06073013414,Near miss,125
+tract,06073013414,Short,428
+tract,06073013415,Covered,390
+tract,06073013415,Crisis ($0 income),1
+tract,06073013415,Extremely short,23
+tract,06073013415,Near miss,27
+tract,06073013415,Short,84
+tract,06073013416,Covered,546
+tract,06073013416,Crisis ($0 income),28
+tract,06073013416,Extremely short,174
+tract,06073013416,Near miss,58
+tract,06073013416,Short,405
+tract,06073013417,Covered,346
+tract,06073013417,Crisis ($0 income),1
+tract,06073013417,Extremely short,111
+tract,06073013417,Near miss,43
+tract,06073013417,Short,168
+tract,06073013418,Covered,729
+tract,06073013418,Crisis ($0 income),32
+tract,06073013418,Extremely short,640
+tract,06073013418,Near miss,90
+tract,06073013418,Short,596
+tract,06073013420,Covered,428
+tract,06073013420,Crisis ($0 income),3
+tract,06073013420,Extremely short,205
+tract,06073013420,Near miss,51
+tract,06073013420,Short,302
+tract,06073013421,Covered,795
+tract,06073013421,Crisis ($0 income),18
+tract,06073013421,Extremely short,129
+tract,06073013421,Near miss,70
+tract,06073013421,Short,286
+tract,06073013422,Covered,717
+tract,06073013422,Crisis ($0 income),10
+tract,06073013422,Extremely short,198
+tract,06073013422,Near miss,52
+tract,06073013422,Short,340
+tract,06073013423,Covered,600
+tract,06073013423,Crisis ($0 income),4
+tract,06073013423,Extremely short,110
+tract,06073013423,Near miss,55
+tract,06073013423,Short,245
+tract,06073013424,Covered,998
+tract,06073013424,Crisis ($0 income),17
+tract,06073013424,Extremely short,265
+tract,06073013424,Near miss,108
+tract,06073013424,Short,471
+tract,06073013425,Covered,297
+tract,06073013425,Crisis ($0 income),9
+tract,06073013425,Extremely short,33
+tract,06073013425,Near miss,31
+tract,06073013425,Short,137
+tract,06073013503,Covered,906
+tract,06073013503,Crisis ($0 income),25
+tract,06073013503,Extremely short,355
+tract,06073013503,Near miss,102
+tract,06073013503,Short,495
+tract,06073013504,Covered,900
+tract,06073013504,Crisis ($0 income),5
+tract,06073013504,Extremely short,79
+tract,06073013504,Near miss,52
+tract,06073013504,Short,271
+tract,06073013505,Covered,980
+tract,06073013505,Crisis ($0 income),4
+tract,06073013505,Extremely short,367
+tract,06073013505,Near miss,86
+tract,06073013505,Short,522
+tract,06073013506,Covered,466
+tract,06073013506,Crisis ($0 income),8
+tract,06073013506,Extremely short,276
+tract,06073013506,Near miss,51
+tract,06073013506,Short,410
+tract,06073013601,Covered,1340
+tract,06073013601,Crisis ($0 income),20
+tract,06073013601,Extremely short,167
+tract,06073013601,Near miss,70
+tract,06073013601,Short,399
+tract,06073013604,Covered,1077
+tract,06073013604,Crisis ($0 income),9
+tract,06073013604,Extremely short,292
+tract,06073013604,Near miss,138
+tract,06073013604,Short,507
+tract,06073013605,Covered,1480
+tract,06073013605,Crisis ($0 income),7
+tract,06073013605,Extremely short,203
+tract,06073013605,Near miss,143
+tract,06073013605,Short,499
+tract,06073013607,Covered,464
+tract,06073013607,Crisis ($0 income),20
+tract,06073013607,Extremely short,173
+tract,06073013607,Near miss,73
+tract,06073013607,Short,222
+tract,06073013608,Covered,576
+tract,06073013608,Crisis ($0 income),30
+tract,06073013608,Extremely short,494
+tract,06073013608,Near miss,71
+tract,06073013608,Short,391
+tract,06073013701,Covered,531
+tract,06073013701,Crisis ($0 income),9
+tract,06073013701,Extremely short,100
+tract,06073013701,Near miss,28
+tract,06073013701,Short,182
+tract,06073013702,Covered,744
+tract,06073013702,Crisis ($0 income),8
+tract,06073013702,Extremely short,256
+tract,06073013702,Near miss,83
+tract,06073013702,Short,594
+tract,06073013801,Covered,980
+tract,06073013801,Crisis ($0 income),10
+tract,06073013801,Extremely short,279
+tract,06073013801,Near miss,71
+tract,06073013801,Short,466
+tract,06073013802,Covered,379
+tract,06073013802,Crisis ($0 income),19
+tract,06073013802,Extremely short,181
+tract,06073013802,Near miss,48
+tract,06073013802,Short,252
+tract,06073013903,Covered,700
+tract,06073013903,Crisis ($0 income),11
+tract,06073013903,Extremely short,167
+tract,06073013903,Near miss,52
+tract,06073013903,Short,231
+tract,06073013905,Covered,764
+tract,06073013905,Extremely short,108
+tract,06073013905,Near miss,53
+tract,06073013905,Short,292
+tract,06073013906,Covered,682
+tract,06073013906,Crisis ($0 income),35
+tract,06073013906,Extremely short,367
+tract,06073013906,Near miss,93
+tract,06073013906,Short,535
+tract,06073013907,Covered,444
+tract,06073013907,Crisis ($0 income),11
+tract,06073013907,Extremely short,339
+tract,06073013907,Near miss,68
+tract,06073013907,Short,377
+tract,06073013908,Covered,583
+tract,06073013908,Extremely short,127
+tract,06073013908,Near miss,56
+tract,06073013908,Short,341
+tract,06073013909,Covered,773
+tract,06073013909,Crisis ($0 income),14
+tract,06073013909,Extremely short,235
+tract,06073013909,Near miss,46
+tract,06073013909,Short,433
+tract,06073014001,Covered,727
+tract,06073014001,Crisis ($0 income),15
+tract,06073014001,Extremely short,328
+tract,06073014001,Near miss,68
+tract,06073014001,Short,384
+tract,06073014002,Covered,498
+tract,06073014002,Crisis ($0 income),4
+tract,06073014002,Extremely short,251
+tract,06073014002,Near miss,58
+tract,06073014002,Short,391
+tract,06073014101,Covered,739
+tract,06073014101,Crisis ($0 income),1
+tract,06073014101,Extremely short,126
+tract,06073014101,Near miss,56
+tract,06073014101,Short,338
+tract,06073014102,Covered,533
+tract,06073014102,Crisis ($0 income),6
+tract,06073014102,Extremely short,159
+tract,06073014102,Near miss,57
+tract,06073014102,Short,310
+tract,06073014200,Covered,1103
+tract,06073014200,Crisis ($0 income),6
+tract,06073014200,Extremely short,267
+tract,06073014200,Near miss,107
+tract,06073014200,Short,516
+tract,06073014300,Covered,489
+tract,06073014300,Crisis ($0 income),4
+tract,06073014300,Extremely short,205
+tract,06073014300,Near miss,57
+tract,06073014300,Short,498
+tract,06073014400,Covered,588
+tract,06073014400,Crisis ($0 income),29
+tract,06073014400,Extremely short,807
+tract,06073014400,Near miss,70
+tract,06073014400,Short,498
+tract,06073014500,Covered,688
+tract,06073014500,Crisis ($0 income),12
+tract,06073014500,Extremely short,239
+tract,06073014500,Near miss,96
+tract,06073014500,Short,406
+tract,06073014601,Covered,1151
+tract,06073014601,Crisis ($0 income),78
+tract,06073014601,Extremely short,481
+tract,06073014601,Near miss,119
+tract,06073014601,Short,471
+tract,06073014602,Covered,1140
+tract,06073014602,Crisis ($0 income),24
+tract,06073014602,Extremely short,286
+tract,06073014602,Near miss,63
+tract,06073014602,Short,389
+tract,06073014701,Covered,885
+tract,06073014701,Crisis ($0 income),23
+tract,06073014701,Extremely short,198
+tract,06073014701,Near miss,76
+tract,06073014701,Short,271
+tract,06073014702,Covered,967
+tract,06073014702,Crisis ($0 income),4
+tract,06073014702,Extremely short,274
+tract,06073014702,Near miss,66
+tract,06073014702,Short,277
+tract,06073014803,Covered,1114
+tract,06073014803,Crisis ($0 income),35
+tract,06073014803,Extremely short,320
+tract,06073014803,Near miss,156
+tract,06073014803,Short,521
+tract,06073014804,Covered,990
+tract,06073014804,Crisis ($0 income),32
+tract,06073014804,Extremely short,315
+tract,06073014804,Near miss,120
+tract,06073014804,Short,488
+tract,06073014805,Covered,1275
+tract,06073014805,Crisis ($0 income),42
+tract,06073014805,Extremely short,362
+tract,06073014805,Near miss,110
+tract,06073014805,Short,462
+tract,06073014806,Covered,634
+tract,06073014806,Crisis ($0 income),73
+tract,06073014806,Extremely short,396
+tract,06073014806,Near miss,116
+tract,06073014806,Short,399
+tract,06073014901,Covered,852
+tract,06073014901,Crisis ($0 income),16
+tract,06073014901,Extremely short,318
+tract,06073014901,Near miss,99
+tract,06073014901,Short,568
+tract,06073014902,Covered,677
+tract,06073014902,Crisis ($0 income),9
+tract,06073014902,Extremely short,271
+tract,06073014902,Near miss,74
+tract,06073014902,Short,446
+tract,06073015001,Covered,857
+tract,06073015001,Crisis ($0 income),14
+tract,06073015001,Extremely short,234
+tract,06073015001,Near miss,107
+tract,06073015001,Short,373
+tract,06073015002,Covered,537
+tract,06073015002,Crisis ($0 income),14
+tract,06073015002,Extremely short,206
+tract,06073015002,Near miss,112
+tract,06073015002,Short,337
+tract,06073015100,Covered,971
+tract,06073015100,Crisis ($0 income),19
+tract,06073015100,Extremely short,266
+tract,06073015100,Near miss,126
+tract,06073015100,Short,380
+tract,06073015200,Covered,1056
+tract,06073015200,Crisis ($0 income),8
+tract,06073015200,Extremely short,83
+tract,06073015200,Near miss,62
+tract,06073015200,Short,175
+tract,06073015301,Covered,410
+tract,06073015301,Crisis ($0 income),28
+tract,06073015301,Extremely short,324
+tract,06073015301,Near miss,42
+tract,06073015301,Short,275
+tract,06073015302,Covered,772
+tract,06073015302,Crisis ($0 income),7
+tract,06073015302,Extremely short,239
+tract,06073015302,Near miss,76
+tract,06073015302,Short,322
+tract,06073015403,Covered,572
+tract,06073015403,Extremely short,44
+tract,06073015403,Near miss,41
+tract,06073015403,Short,172
+tract,06073015405,Covered,1019
+tract,06073015405,Crisis ($0 income),3
+tract,06073015405,Extremely short,224
+tract,06073015405,Near miss,78
+tract,06073015405,Short,408
+tract,06073015406,Covered,597
+tract,06073015406,Crisis ($0 income),1
+tract,06073015406,Extremely short,83
+tract,06073015406,Near miss,32
+tract,06073015406,Short,148
+tract,06073015407,Covered,300
+tract,06073015407,Crisis ($0 income),29
+tract,06073015407,Extremely short,472
+tract,06073015407,Near miss,57
+tract,06073015407,Short,408
+tract,06073015408,Covered,717
+tract,06073015408,Crisis ($0 income),7
+tract,06073015408,Extremely short,339
+tract,06073015408,Near miss,69
+tract,06073015408,Short,259
+tract,06073015501,Covered,1018
+tract,06073015501,Crisis ($0 income),8
+tract,06073015501,Extremely short,299
+tract,06073015501,Near miss,63
+tract,06073015501,Short,477
+tract,06073015502,Covered,596
+tract,06073015502,Extremely short,118
+tract,06073015502,Near miss,44
+tract,06073015502,Short,234
+tract,06073015601,Covered,620
+tract,06073015601,Crisis ($0 income),66
+tract,06073015601,Extremely short,750
+tract,06073015601,Near miss,87
+tract,06073015601,Short,553
+tract,06073015602,Covered,487
+tract,06073015602,Crisis ($0 income),4
+tract,06073015602,Extremely short,133
+tract,06073015602,Near miss,34
+tract,06073015602,Short,164
+tract,06073015701,Covered,431
+tract,06073015701,Crisis ($0 income),30
+tract,06073015701,Extremely short,986
+tract,06073015701,Near miss,82
+tract,06073015701,Short,807
+tract,06073015704,Covered,253
+tract,06073015704,Crisis ($0 income),15
+tract,06073015704,Extremely short,714
+tract,06073015704,Near miss,30
+tract,06073015704,Short,424
+tract,06073015705,Covered,401
+tract,06073015705,Crisis ($0 income),14
+tract,06073015705,Extremely short,395
+tract,06073015705,Near miss,48
+tract,06073015705,Short,422
+tract,06073015706,Covered,167
+tract,06073015706,Crisis ($0 income),21
+tract,06073015706,Extremely short,398
+tract,06073015706,Near miss,25
+tract,06073015706,Short,200
+tract,06073015801,Covered,337
+tract,06073015801,Crisis ($0 income),23
+tract,06073015801,Extremely short,437
+tract,06073015801,Near miss,67
+tract,06073015801,Short,584
+tract,06073015802,Covered,496
+tract,06073015802,Crisis ($0 income),16
+tract,06073015802,Extremely short,444
+tract,06073015802,Near miss,95
+tract,06073015802,Short,470
+tract,06073015901,Covered,153
+tract,06073015901,Crisis ($0 income),21
+tract,06073015901,Extremely short,458
+tract,06073015901,Near miss,41
+tract,06073015901,Short,312
+tract,06073015902,Covered,436
+tract,06073015902,Crisis ($0 income),47
+tract,06073015902,Extremely short,746
+tract,06073015902,Near miss,57
+tract,06073015902,Short,474
+tract,06073016000,Covered,448
+tract,06073016000,Crisis ($0 income),3
+tract,06073016000,Extremely short,254
+tract,06073016000,Near miss,19
+tract,06073016000,Short,187
+tract,06073016100,Covered,1174
+tract,06073016100,Crisis ($0 income),18
+tract,06073016100,Extremely short,364
+tract,06073016100,Near miss,95
+tract,06073016100,Short,456
+tract,06073016201,Covered,1158
+tract,06073016201,Crisis ($0 income),15
+tract,06073016201,Extremely short,248
+tract,06073016201,Near miss,94
+tract,06073016201,Short,378
+tract,06073016202,Covered,567
+tract,06073016202,Crisis ($0 income),6
+tract,06073016202,Extremely short,275
+tract,06073016202,Near miss,88
+tract,06073016202,Short,394
+tract,06073016301,Covered,578
+tract,06073016301,Crisis ($0 income),42
+tract,06073016301,Extremely short,665
+tract,06073016301,Near miss,72
+tract,06073016301,Short,447
+tract,06073016302,Covered,443
+tract,06073016302,Crisis ($0 income),40
+tract,06073016302,Extremely short,706
+tract,06073016302,Near miss,48
+tract,06073016302,Short,541
+tract,06073016401,Covered,905
+tract,06073016401,Crisis ($0 income),3
+tract,06073016401,Extremely short,233
+tract,06073016401,Near miss,102
+tract,06073016401,Short,444
+tract,06073016403,Covered,684
+tract,06073016403,Crisis ($0 income),1
+tract,06073016403,Extremely short,381
+tract,06073016403,Near miss,73
+tract,06073016403,Short,501
+tract,06073016404,Covered,251
+tract,06073016404,Crisis ($0 income),37
+tract,06073016404,Extremely short,351
+tract,06073016404,Near miss,28
+tract,06073016404,Short,237
+tract,06073016502,Covered,747
+tract,06073016502,Crisis ($0 income),28
+tract,06073016502,Extremely short,849
+tract,06073016502,Near miss,128
+tract,06073016502,Short,728
+tract,06073016503,Covered,516
+tract,06073016503,Crisis ($0 income),2
+tract,06073016503,Extremely short,130
+tract,06073016503,Near miss,49
+tract,06073016503,Short,254
+tract,06073016504,Covered,806
+tract,06073016504,Crisis ($0 income),54
+tract,06073016504,Extremely short,669
+tract,06073016504,Near miss,82
+tract,06073016504,Short,633
+tract,06073016606,Covered,854
+tract,06073016606,Crisis ($0 income),2
+tract,06073016606,Extremely short,147
+tract,06073016606,Near miss,69
+tract,06073016606,Short,338
+tract,06073016607,Covered,1501
+tract,06073016607,Crisis ($0 income),21
+tract,06073016607,Extremely short,327
+tract,06073016607,Near miss,107
+tract,06073016607,Short,503
+tract,06073016608,Covered,515
+tract,06073016608,Extremely short,70
+tract,06073016608,Near miss,33
+tract,06073016608,Short,191
+tract,06073016609,Covered,1076
+tract,06073016609,Crisis ($0 income),8
+tract,06073016609,Extremely short,287
+tract,06073016609,Near miss,87
+tract,06073016609,Short,559
+tract,06073016610,Covered,669
+tract,06073016610,Crisis ($0 income),28
+tract,06073016610,Extremely short,324
+tract,06073016610,Near miss,71
+tract,06073016610,Short,454
+tract,06073016613,Covered,425
+tract,06073016613,Crisis ($0 income),5
+tract,06073016613,Extremely short,69
+tract,06073016613,Near miss,29
+tract,06073016613,Short,191
+tract,06073016614,Covered,728
+tract,06073016614,Crisis ($0 income),13
+tract,06073016614,Extremely short,256
+tract,06073016614,Near miss,72
+tract,06073016614,Short,320
+tract,06073016615,Covered,802
+tract,06073016615,Crisis ($0 income),8
+tract,06073016615,Extremely short,153
+tract,06073016615,Near miss,47
+tract,06073016615,Short,234
+tract,06073016616,Covered,528
+tract,06073016616,Crisis ($0 income),17
+tract,06073016616,Extremely short,443
+tract,06073016616,Near miss,50
+tract,06073016616,Short,333
+tract,06073016617,Covered,516
+tract,06073016617,Crisis ($0 income),48
+tract,06073016617,Extremely short,625
+tract,06073016617,Near miss,46
+tract,06073016617,Short,355
+tract,06073016618,Covered,943
+tract,06073016618,Crisis ($0 income),17
+tract,06073016618,Extremely short,243
+tract,06073016618,Near miss,83
+tract,06073016618,Short,332
+tract,06073016619,Covered,881
+tract,06073016619,Crisis ($0 income),8
+tract,06073016619,Extremely short,400
+tract,06073016619,Near miss,83
+tract,06073016619,Short,454
+tract,06073016620,Covered,416
+tract,06073016620,Extremely short,140
+tract,06073016620,Near miss,57
+tract,06073016620,Short,268
+tract,06073016621,Covered,989
+tract,06073016621,Crisis ($0 income),1
+tract,06073016621,Extremely short,128
+tract,06073016621,Near miss,58
+tract,06073016621,Short,238
+tract,06073016703,Covered,637
+tract,06073016703,Crisis ($0 income),12
+tract,06073016703,Extremely short,158
+tract,06073016703,Near miss,64
+tract,06073016703,Short,279
+tract,06073016704,Covered,1442
+tract,06073016704,Crisis ($0 income),15
+tract,06073016704,Extremely short,276
+tract,06073016704,Near miss,81
+tract,06073016704,Short,623
+tract,06073016705,Covered,818
+tract,06073016705,Crisis ($0 income),23
+tract,06073016705,Extremely short,364
+tract,06073016705,Near miss,52
+tract,06073016705,Short,592
+tract,06073016706,Covered,408
+tract,06073016706,Crisis ($0 income),18
+tract,06073016706,Extremely short,197
+tract,06073016706,Near miss,39
+tract,06073016706,Short,245
+tract,06073016804,Covered,1188
+tract,06073016804,Crisis ($0 income),9
+tract,06073016804,Extremely short,545
+tract,06073016804,Near miss,131
+tract,06073016804,Short,1052
+tract,06073016806,Covered,583
+tract,06073016806,Crisis ($0 income),8
+tract,06073016806,Extremely short,316
+tract,06073016806,Near miss,38
+tract,06073016806,Short,357
+tract,06073016807,Covered,1565
+tract,06073016807,Crisis ($0 income),15
+tract,06073016807,Extremely short,379
+tract,06073016807,Near miss,95
+tract,06073016807,Short,563
+tract,06073016809,Covered,801
+tract,06073016809,Crisis ($0 income),13
+tract,06073016809,Extremely short,479
+tract,06073016809,Near miss,63
+tract,06073016809,Short,525
+tract,06073016810,Covered,551
+tract,06073016810,Crisis ($0 income),11
+tract,06073016810,Extremely short,120
+tract,06073016810,Near miss,36
+tract,06073016810,Short,167
+tract,06073016811,Covered,937
+tract,06073016811,Crisis ($0 income),31
+tract,06073016811,Extremely short,272
+tract,06073016811,Near miss,63
+tract,06073016811,Short,378
+tract,06073016812,Covered,573
+tract,06073016812,Crisis ($0 income),18
+tract,06073016812,Extremely short,275
+tract,06073016812,Near miss,37
+tract,06073016812,Short,341
+tract,06073016813,Covered,627
+tract,06073016813,Crisis ($0 income),7
+tract,06073016813,Extremely short,210
+tract,06073016813,Near miss,31
+tract,06073016813,Short,264
+tract,06073016901,Covered,1392
+tract,06073016901,Crisis ($0 income),37
+tract,06073016901,Extremely short,429
+tract,06073016901,Near miss,79
+tract,06073016901,Short,444
+tract,06073016902,Covered,440
+tract,06073016902,Crisis ($0 income),4
+tract,06073016902,Extremely short,117
+tract,06073016902,Near miss,25
+tract,06073016902,Short,168
+tract,06073017006,Covered,659
+tract,06073017006,Crisis ($0 income),10
+tract,06073017006,Extremely short,109
+tract,06073017006,Near miss,47
+tract,06073017006,Short,205
+tract,06073017009,Covered,786
+tract,06073017009,Crisis ($0 income),8
+tract,06073017009,Extremely short,173
+tract,06073017009,Near miss,127
+tract,06073017009,Short,427
+tract,06073017010,Covered,725
+tract,06073017010,Crisis ($0 income),5
+tract,06073017010,Extremely short,78
+tract,06073017010,Near miss,33
+tract,06073017010,Short,126
+tract,06073017014,Covered,742
+tract,06073017014,Crisis ($0 income),25
+tract,06073017014,Extremely short,227
+tract,06073017014,Near miss,94
+tract,06073017014,Short,496
+tract,06073017018,Covered,1134
+tract,06073017018,Crisis ($0 income),16
+tract,06073017018,Extremely short,271
+tract,06073017018,Near miss,115
+tract,06073017018,Short,398
+tract,06073017020,Covered,1207
+tract,06073017020,Crisis ($0 income),8
+tract,06073017020,Extremely short,95
+tract,06073017020,Near miss,54
+tract,06073017020,Short,174
+tract,06073017021,Covered,841
+tract,06073017021,Crisis ($0 income),8
+tract,06073017021,Extremely short,69
+tract,06073017021,Near miss,43
+tract,06073017021,Short,144
+tract,06073017022,Covered,1285
+tract,06073017022,Crisis ($0 income),27
+tract,06073017022,Extremely short,300
+tract,06073017022,Near miss,132
+tract,06073017022,Short,505
+tract,06073017031,Covered,829
+tract,06073017031,Crisis ($0 income),7
+tract,06073017031,Extremely short,161
+tract,06073017031,Near miss,67
+tract,06073017031,Short,227
+tract,06073017033,Covered,1277
+tract,06073017033,Crisis ($0 income),6
+tract,06073017033,Extremely short,197
+tract,06073017033,Near miss,109
+tract,06073017033,Short,324
+tract,06073017034,Covered,1421
+tract,06073017034,Crisis ($0 income),6
+tract,06073017034,Extremely short,223
+tract,06073017034,Near miss,101
+tract,06073017034,Short,343
+tract,06073017035,Covered,698
+tract,06073017035,Crisis ($0 income),39
+tract,06073017035,Extremely short,248
+tract,06073017035,Near miss,44
+tract,06073017035,Short,228
+tract,06073017036,Covered,849
+tract,06073017036,Crisis ($0 income),4
+tract,06073017036,Extremely short,44
+tract,06073017036,Near miss,62
+tract,06073017036,Short,142
+tract,06073017037,Covered,1151
+tract,06073017037,Crisis ($0 income),14
+tract,06073017037,Extremely short,224
+tract,06073017037,Near miss,103
+tract,06073017037,Short,335
+tract,06073017039,Covered,1548
+tract,06073017039,Crisis ($0 income),29
+tract,06073017039,Extremely short,340
+tract,06073017039,Near miss,163
+tract,06073017039,Short,555
+tract,06073017040,Covered,1036
+tract,06073017040,Crisis ($0 income),12
+tract,06073017040,Extremely short,147
+tract,06073017040,Near miss,49
+tract,06073017040,Short,249
+tract,06073017041,Covered,1236
+tract,06073017041,Crisis ($0 income),25
+tract,06073017041,Extremely short,138
+tract,06073017041,Near miss,111
+tract,06073017041,Short,395
+tract,06073017043,Covered,1420
+tract,06073017043,Crisis ($0 income),14
+tract,06073017043,Extremely short,260
+tract,06073017043,Near miss,98
+tract,06073017043,Short,348
+tract,06073017044,Covered,1406
+tract,06073017044,Extremely short,118
+tract,06073017044,Near miss,78
+tract,06073017044,Short,325
+tract,06073017045,Covered,595
+tract,06073017045,Crisis ($0 income),1
+tract,06073017045,Extremely short,51
+tract,06073017045,Near miss,32
+tract,06073017045,Short,115
+tract,06073017046,Covered,947
+tract,06073017046,Crisis ($0 income),9
+tract,06073017046,Extremely short,85
+tract,06073017046,Near miss,63
+tract,06073017046,Short,268
+tract,06073017047,Covered,904
+tract,06073017047,Crisis ($0 income),4
+tract,06073017047,Extremely short,149
+tract,06073017047,Near miss,74
+tract,06073017047,Short,348
+tract,06073017048,Covered,1099
+tract,06073017048,Crisis ($0 income),20
+tract,06073017048,Extremely short,308
+tract,06073017048,Near miss,143
+tract,06073017048,Short,611
+tract,06073017049,Covered,504
+tract,06073017049,Crisis ($0 income),25
+tract,06073017049,Extremely short,146
+tract,06073017049,Near miss,62
+tract,06073017049,Short,194
+tract,06073017050,Covered,515
+tract,06073017050,Crisis ($0 income),10
+tract,06073017050,Extremely short,216
+tract,06073017050,Near miss,33
+tract,06073017050,Short,219
+tract,06073017051,Covered,1417
+tract,06073017051,Crisis ($0 income),13
+tract,06073017051,Extremely short,184
+tract,06073017051,Near miss,138
+tract,06073017051,Short,428
+tract,06073017052,Covered,1328
+tract,06073017052,Crisis ($0 income),3
+tract,06073017052,Extremely short,206
+tract,06073017052,Near miss,114
+tract,06073017052,Short,470
+tract,06073017053,Covered,891
+tract,06073017053,Crisis ($0 income),3
+tract,06073017053,Extremely short,59
+tract,06073017053,Near miss,45
+tract,06073017053,Short,164
+tract,06073017054,Covered,1393
+tract,06073017054,Crisis ($0 income),5
+tract,06073017054,Extremely short,187
+tract,06073017054,Near miss,66
+tract,06073017054,Short,308
+tract,06073017055,Covered,1408
+tract,06073017055,Crisis ($0 income),6
+tract,06073017055,Extremely short,158
+tract,06073017055,Near miss,97
+tract,06073017055,Short,244
+tract,06073017056,Covered,1085
+tract,06073017056,Crisis ($0 income),17
+tract,06073017056,Extremely short,154
+tract,06073017056,Near miss,114
+tract,06073017056,Short,397
+tract,06073017057,Covered,997
+tract,06073017057,Crisis ($0 income),12
+tract,06073017057,Extremely short,206
+tract,06073017057,Near miss,53
+tract,06073017057,Short,248
+tract,06073017058,Covered,1078
+tract,06073017058,Crisis ($0 income),6
+tract,06073017058,Extremely short,293
+tract,06073017058,Near miss,105
+tract,06073017058,Short,350
+tract,06073017059,Covered,682
+tract,06073017059,Crisis ($0 income),17
+tract,06073017059,Extremely short,346
+tract,06073017059,Near miss,91
+tract,06073017059,Short,423
+tract,06073017060,Covered,776
+tract,06073017060,Crisis ($0 income),2
+tract,06073017060,Extremely short,241
+tract,06073017060,Near miss,42
+tract,06073017060,Short,269
+tract,06073017061,Covered,1000
+tract,06073017061,Crisis ($0 income),14
+tract,06073017061,Extremely short,196
+tract,06073017061,Near miss,72
+tract,06073017061,Short,185
+tract,06073017062,Covered,1218
+tract,06073017062,Crisis ($0 income),5
+tract,06073017062,Extremely short,83
+tract,06073017062,Near miss,32
+tract,06073017062,Short,159
+tract,06073017063,Covered,956
+tract,06073017063,Crisis ($0 income),8
+tract,06073017063,Extremely short,221
+tract,06073017063,Near miss,72
+tract,06073017063,Short,368
+tract,06073017064,Covered,1628
+tract,06073017064,Crisis ($0 income),11
+tract,06073017064,Extremely short,184
+tract,06073017064,Near miss,98
+tract,06073017064,Short,322
+tract,06073017065,Covered,2313
+tract,06073017065,Crisis ($0 income),8
+tract,06073017065,Extremely short,386
+tract,06073017065,Near miss,124
+tract,06073017065,Short,488
+tract,06073017066,Covered,1295
+tract,06073017066,Crisis ($0 income),6
+tract,06073017066,Extremely short,221
+tract,06073017066,Near miss,49
+tract,06073017066,Short,248
+tract,06073017067,Covered,587
+tract,06073017067,Crisis ($0 income),14
+tract,06073017067,Extremely short,137
+tract,06073017067,Near miss,24
+tract,06073017067,Short,105
+tract,06073017068,Covered,1158
+tract,06073017068,Crisis ($0 income),13
+tract,06073017068,Extremely short,206
+tract,06073017068,Near miss,122
+tract,06073017068,Short,292
+tract,06073017069,Covered,522
+tract,06073017069,Crisis ($0 income),5
+tract,06073017069,Extremely short,84
+tract,06073017069,Near miss,36
+tract,06073017069,Short,154
+tract,06073017070,Covered,1027
+tract,06073017070,Crisis ($0 income),28
+tract,06073017070,Extremely short,257
+tract,06073017070,Near miss,57
+tract,06073017070,Short,231
+tract,06073017071,Covered,1163
+tract,06073017071,Crisis ($0 income),11
+tract,06073017071,Extremely short,266
+tract,06073017071,Near miss,65
+tract,06073017071,Short,295
+tract,06073017104,Covered,848
+tract,06073017104,Crisis ($0 income),8
+tract,06073017104,Extremely short,215
+tract,06073017104,Near miss,65
+tract,06073017104,Short,271
+tract,06073017106,Covered,1047
+tract,06073017106,Crisis ($0 income),13
+tract,06073017106,Extremely short,181
+tract,06073017106,Near miss,28
+tract,06073017106,Short,198
+tract,06073017107,Covered,811
+tract,06073017107,Crisis ($0 income),12
+tract,06073017107,Extremely short,86
+tract,06073017107,Near miss,38
+tract,06073017107,Short,112
+tract,06073017108,Covered,1119
+tract,06073017108,Crisis ($0 income),11
+tract,06073017108,Extremely short,168
+tract,06073017108,Near miss,62
+tract,06073017108,Short,276
+tract,06073017109,Covered,1408
+tract,06073017109,Crisis ($0 income),5
+tract,06073017109,Extremely short,244
+tract,06073017109,Near miss,91
+tract,06073017109,Short,344
+tract,06073017111,Covered,1282
+tract,06073017111,Crisis ($0 income),13
+tract,06073017111,Extremely short,108
+tract,06073017111,Near miss,53
+tract,06073017111,Short,208
+tract,06073017112,Covered,556
+tract,06073017112,Extremely short,27
+tract,06073017112,Near miss,26
+tract,06073017112,Short,82
+tract,06073017113,Covered,1054
+tract,06073017113,Crisis ($0 income),4
+tract,06073017113,Extremely short,239
+tract,06073017113,Near miss,94
+tract,06073017113,Short,415
+tract,06073017201,Covered,849
+tract,06073017201,Crisis ($0 income),4
+tract,06073017201,Extremely short,117
+tract,06073017201,Near miss,29
+tract,06073017201,Short,103
+tract,06073017202,Covered,526
+tract,06073017202,Crisis ($0 income),9
+tract,06073017202,Extremely short,109
+tract,06073017202,Near miss,20
+tract,06073017202,Short,89
+tract,06073017303,Covered,755
+tract,06073017303,Crisis ($0 income),7
+tract,06073017303,Extremely short,215
+tract,06073017303,Near miss,54
+tract,06073017303,Short,338
+tract,06073017305,Covered,868
+tract,06073017305,Crisis ($0 income),2
+tract,06073017305,Extremely short,133
+tract,06073017305,Near miss,62
+tract,06073017305,Short,294
+tract,06073017306,Covered,825
+tract,06073017306,Crisis ($0 income),2
+tract,06073017306,Extremely short,74
+tract,06073017306,Near miss,44
+tract,06073017306,Short,176
+tract,06073017307,Covered,772
+tract,06073017307,Crisis ($0 income),4
+tract,06073017307,Extremely short,101
+tract,06073017307,Near miss,46
+tract,06073017307,Short,156
+tract,06073017308,Covered,582
+tract,06073017308,Crisis ($0 income),49
+tract,06073017308,Extremely short,283
+tract,06073017308,Near miss,36
+tract,06073017308,Short,238
+tract,06073017403,Covered,1242
+tract,06073017403,Crisis ($0 income),11
+tract,06073017403,Extremely short,270
+tract,06073017403,Near miss,67
+tract,06073017403,Short,355
+tract,06073017405,Covered,732
+tract,06073017405,Crisis ($0 income),2
+tract,06073017405,Extremely short,243
+tract,06073017405,Near miss,46
+tract,06073017405,Short,294
+tract,06073017406,Covered,810
+tract,06073017406,Extremely short,77
+tract,06073017406,Near miss,39
+tract,06073017406,Short,180
+tract,06073017407,Covered,951
+tract,06073017407,Crisis ($0 income),8
+tract,06073017407,Extremely short,104
+tract,06073017407,Near miss,42
+tract,06073017407,Short,144
+tract,06073017408,Covered,826
+tract,06073017408,Crisis ($0 income),12
+tract,06073017408,Extremely short,72
+tract,06073017408,Near miss,33
+tract,06073017408,Short,200
+tract,06073017501,Covered,934
+tract,06073017501,Crisis ($0 income),19
+tract,06073017501,Extremely short,135
+tract,06073017501,Near miss,48
+tract,06073017501,Short,162
+tract,06073017502,Covered,835
+tract,06073017502,Crisis ($0 income),5
+tract,06073017502,Extremely short,151
+tract,06073017502,Near miss,62
+tract,06073017502,Short,295
+tract,06073017601,Covered,1500
+tract,06073017601,Crisis ($0 income),18
+tract,06073017601,Extremely short,265
+tract,06073017601,Near miss,46
+tract,06073017601,Short,318
+tract,06073017603,Covered,820
+tract,06073017603,Crisis ($0 income),17
+tract,06073017603,Extremely short,82
+tract,06073017603,Near miss,33
+tract,06073017603,Short,170
+tract,06073017605,Covered,825
+tract,06073017605,Crisis ($0 income),13
+tract,06073017605,Extremely short,262
+tract,06073017605,Near miss,39
+tract,06073017605,Short,193
+tract,06073017606,Covered,905
+tract,06073017606,Crisis ($0 income),52
+tract,06073017606,Extremely short,338
+tract,06073017606,Near miss,79
+tract,06073017606,Short,267
+tract,06073017701,Covered,1380
+tract,06073017701,Crisis ($0 income),34
+tract,06073017701,Extremely short,272
+tract,06073017701,Near miss,99
+tract,06073017701,Short,434
+tract,06073017702,Covered,930
+tract,06073017702,Crisis ($0 income),4
+tract,06073017702,Extremely short,153
+tract,06073017702,Near miss,54
+tract,06073017702,Short,276
+tract,06073017801,Covered,1639
+tract,06073017801,Crisis ($0 income),69
+tract,06073017801,Extremely short,526
+tract,06073017801,Near miss,97
+tract,06073017801,Short,526
+tract,06073017808,Covered,1467
+tract,06073017808,Crisis ($0 income),12
+tract,06073017808,Extremely short,201
+tract,06073017808,Near miss,114
+tract,06073017808,Short,377
+tract,06073017809,Covered,572
+tract,06073017809,Crisis ($0 income),13
+tract,06073017809,Extremely short,99
+tract,06073017809,Near miss,27
+tract,06073017809,Short,167
+tract,06073017810,Covered,1134
+tract,06073017810,Crisis ($0 income),18
+tract,06073017810,Extremely short,356
+tract,06073017810,Near miss,89
+tract,06073017810,Short,415
+tract,06073017811,Covered,1809
+tract,06073017811,Crisis ($0 income),71
+tract,06073017811,Extremely short,413
+tract,06073017811,Near miss,107
+tract,06073017811,Short,272
+tract,06073017813,Covered,987
+tract,06073017813,Crisis ($0 income),23
+tract,06073017813,Extremely short,263
+tract,06073017813,Near miss,79
+tract,06073017813,Short,368
+tract,06073017901,Covered,863
+tract,06073017901,Crisis ($0 income),32
+tract,06073017901,Extremely short,435
+tract,06073017901,Near miss,97
+tract,06073017901,Short,486
+tract,06073017902,Covered,558
+tract,06073017902,Crisis ($0 income),32
+tract,06073017902,Extremely short,443
+tract,06073017902,Near miss,44
+tract,06073017902,Short,223
+tract,06073018000,Covered,1139
+tract,06073018000,Crisis ($0 income),49
+tract,06073018000,Extremely short,218
+tract,06073018000,Near miss,68
+tract,06073018000,Short,306
+tract,06073018101,Covered,780
+tract,06073018101,Crisis ($0 income),11
+tract,06073018101,Extremely short,217
+tract,06073018101,Near miss,86
+tract,06073018101,Short,262
+tract,06073018102,Covered,643
+tract,06073018102,Crisis ($0 income),8
+tract,06073018102,Extremely short,363
+tract,06073018102,Near miss,44
+tract,06073018102,Short,191
+tract,06073018201,Covered,531
+tract,06073018201,Crisis ($0 income),13
+tract,06073018201,Extremely short,350
+tract,06073018201,Near miss,67
+tract,06073018201,Short,322
+tract,06073018202,Covered,527
+tract,06073018202,Crisis ($0 income),9
+tract,06073018202,Extremely short,212
+tract,06073018202,Near miss,53
+tract,06073018202,Short,369
+tract,06073018301,Covered,300
+tract,06073018301,Crisis ($0 income),5
+tract,06073018301,Extremely short,67
+tract,06073018301,Near miss,25
+tract,06073018301,Short,179
+tract,06073018302,Covered,279
+tract,06073018302,Crisis ($0 income),10
+tract,06073018302,Extremely short,172
+tract,06073018302,Near miss,20
+tract,06073018302,Short,173
+tract,06073018400,Covered,730
+tract,06073018400,Crisis ($0 income),43
+tract,06073018400,Extremely short,480
+tract,06073018400,Near miss,63
+tract,06073018400,Short,331
+tract,06073018504,Covered,1197
+tract,06073018504,Crisis ($0 income),8
+tract,06073018504,Extremely short,311
+tract,06073018504,Near miss,148
+tract,06073018504,Short,863
+tract,06073018509,Covered,533
+tract,06073018509,Crisis ($0 income),41
+tract,06073018509,Extremely short,519
+tract,06073018509,Near miss,118
+tract,06073018509,Short,699
+tract,06073018510,Covered,333
+tract,06073018510,Crisis ($0 income),20
+tract,06073018510,Extremely short,363
+tract,06073018510,Near miss,52
+tract,06073018510,Short,303
+tract,06073018511,Covered,734
+tract,06073018511,Crisis ($0 income),32
+tract,06073018511,Extremely short,401
+tract,06073018511,Near miss,126
+tract,06073018511,Short,598
+tract,06073018512,Covered,687
+tract,06073018512,Crisis ($0 income),47
+tract,06073018512,Extremely short,572
+tract,06073018512,Near miss,84
+tract,06073018512,Short,628
+tract,06073018515,Covered,964
+tract,06073018515,Extremely short,288
+tract,06073018515,Near miss,129
+tract,06073018515,Short,517
+tract,06073018516,Covered,594
+tract,06073018516,Crisis ($0 income),11
+tract,06073018516,Extremely short,205
+tract,06073018516,Near miss,94
+tract,06073018516,Short,391
+tract,06073018517,Covered,813
+tract,06073018517,Crisis ($0 income),38
+tract,06073018517,Extremely short,364
+tract,06073018517,Near miss,119
+tract,06073018517,Short,471
+tract,06073018518,Covered,350
+tract,06073018518,Crisis ($0 income),3
+tract,06073018518,Extremely short,189
+tract,06073018518,Near miss,60
+tract,06073018518,Short,295
+tract,06073018519,Covered,319
+tract,06073018519,Crisis ($0 income),16
+tract,06073018519,Extremely short,382
+tract,06073018519,Near miss,87
+tract,06073018519,Short,569
+tract,06073018520,Covered,578
+tract,06073018520,Crisis ($0 income),25
+tract,06073018520,Extremely short,284
+tract,06073018520,Near miss,96
+tract,06073018520,Short,596
+tract,06073018521,Covered,723
+tract,06073018521,Crisis ($0 income),13
+tract,06073018521,Extremely short,385
+tract,06073018521,Near miss,55
+tract,06073018521,Short,408
+tract,06073018522,Covered,1204
+tract,06073018522,Crisis ($0 income),9
+tract,06073018522,Extremely short,147
+tract,06073018522,Near miss,112
+tract,06073018522,Short,455
+tract,06073018523,Covered,1025
+tract,06073018523,Crisis ($0 income),11
+tract,06073018523,Extremely short,310
+tract,06073018523,Near miss,118
+tract,06073018523,Short,609
+tract,06073018524,Covered,520
+tract,06073018524,Crisis ($0 income),9
+tract,06073018524,Extremely short,284
+tract,06073018524,Near miss,47
+tract,06073018524,Short,430
+tract,06073018525,Covered,817
+tract,06073018525,Crisis ($0 income),5
+tract,06073018525,Extremely short,130
+tract,06073018525,Near miss,99
+tract,06073018525,Short,357
+tract,06073018601,Covered,642
+tract,06073018601,Crisis ($0 income),3
+tract,06073018601,Extremely short,212
+tract,06073018601,Near miss,69
+tract,06073018601,Short,506
+tract,06073018608,Covered,532
+tract,06073018608,Crisis ($0 income),3
+tract,06073018608,Extremely short,125
+tract,06073018608,Near miss,54
+tract,06073018608,Short,301
+tract,06073018609,Covered,529
+tract,06073018609,Crisis ($0 income),45
+tract,06073018609,Extremely short,538
+tract,06073018609,Near miss,80
+tract,06073018609,Short,609
+tract,06073018612,Covered,768
+tract,06073018612,Extremely short,148
+tract,06073018612,Near miss,87
+tract,06073018612,Short,360
+tract,06073018613,Covered,469
+tract,06073018613,Crisis ($0 income),6
+tract,06073018613,Extremely short,226
+tract,06073018613,Near miss,70
+tract,06073018613,Short,432
+tract,06073018615,Covered,216
+tract,06073018615,Crisis ($0 income),2
+tract,06073018615,Extremely short,264
+tract,06073018615,Near miss,30
+tract,06073018615,Short,324
+tract,06073018616,Covered,383
+tract,06073018616,Crisis ($0 income),45
+tract,06073018616,Extremely short,507
+tract,06073018616,Near miss,67
+tract,06073018616,Short,460
+tract,06073018617,Covered,576
+tract,06073018617,Crisis ($0 income),10
+tract,06073018617,Extremely short,98
+tract,06073018617,Near miss,76
+tract,06073018617,Short,240
+tract,06073018618,Covered,194
+tract,06073018618,Crisis ($0 income),32
+tract,06073018618,Extremely short,321
+tract,06073018618,Near miss,42
+tract,06073018618,Short,396
+tract,06073018619,Covered,1044
+tract,06073018619,Crisis ($0 income),7
+tract,06073018619,Extremely short,128
+tract,06073018619,Near miss,97
+tract,06073018619,Short,367
+tract,06073018620,Covered,219
+tract,06073018620,Crisis ($0 income),9
+tract,06073018620,Extremely short,114
+tract,06073018620,Near miss,38
+tract,06073018620,Short,221
+tract,06073018621,Covered,145
+tract,06073018621,Crisis ($0 income),9
+tract,06073018621,Extremely short,154
+tract,06073018621,Near miss,28
+tract,06073018621,Short,227
+tract,06073018622,Covered,555
+tract,06073018622,Crisis ($0 income),32
+tract,06073018622,Extremely short,522
+tract,06073018622,Near miss,135
+tract,06073018622,Short,632
+tract,06073018700,Covered,1044
+tract,06073018700,Crisis ($0 income),153
+tract,06073018700,Extremely short,2706
+tract,06073018700,Near miss,345
+tract,06073018700,Short,3012
+tract,06073018801,Covered,732
+tract,06073018801,Crisis ($0 income),21
+tract,06073018801,Extremely short,160
+tract,06073018801,Near miss,56
+tract,06073018801,Short,258
+tract,06073018803,Covered,1005
+tract,06073018803,Crisis ($0 income),33
+tract,06073018803,Extremely short,335
+tract,06073018803,Near miss,67
+tract,06073018803,Short,439
+tract,06073018804,Covered,1462
+tract,06073018804,Crisis ($0 income),14
+tract,06073018804,Extremely short,281
+tract,06073018804,Near miss,94
+tract,06073018804,Short,262
+tract,06073018805,Covered,952
+tract,06073018805,Crisis ($0 income),7
+tract,06073018805,Extremely short,185
+tract,06073018805,Near miss,50
+tract,06073018805,Short,279
+tract,06073018903,Covered,701
+tract,06073018903,Crisis ($0 income),15
+tract,06073018903,Extremely short,354
+tract,06073018903,Near miss,63
+tract,06073018903,Short,520
+tract,06073018904,Covered,734
+tract,06073018904,Crisis ($0 income),28
+tract,06073018904,Extremely short,430
+tract,06073018904,Near miss,76
+tract,06073018904,Short,611
+tract,06073018905,Covered,734
+tract,06073018905,Crisis ($0 income),23
+tract,06073018905,Extremely short,425
+tract,06073018905,Near miss,79
+tract,06073018905,Short,544
+tract,06073018906,Covered,830
+tract,06073018906,Crisis ($0 income),22
+tract,06073018906,Extremely short,370
+tract,06073018906,Near miss,76
+tract,06073018906,Short,596
+tract,06073019001,Covered,1429
+tract,06073019001,Crisis ($0 income),21
+tract,06073019001,Extremely short,266
+tract,06073019001,Near miss,72
+tract,06073019001,Short,442
+tract,06073019002,Covered,1008
+tract,06073019002,Crisis ($0 income),15
+tract,06073019002,Extremely short,183
+tract,06073019002,Near miss,77
+tract,06073019002,Short,299
+tract,06073019103,Covered,1159
+tract,06073019103,Crisis ($0 income),6
+tract,06073019103,Extremely short,384
+tract,06073019103,Near miss,117
+tract,06073019103,Short,406
+tract,06073019105,Covered,1881
+tract,06073019105,Crisis ($0 income),55
+tract,06073019105,Extremely short,411
+tract,06073019105,Near miss,113
+tract,06073019105,Short,641
+tract,06073019107,Covered,465
+tract,06073019107,Crisis ($0 income),8
+tract,06073019107,Extremely short,145
+tract,06073019107,Near miss,20
+tract,06073019107,Short,161
+tract,06073019108,Covered,394
+tract,06073019108,Crisis ($0 income),9
+tract,06073019108,Extremely short,135
+tract,06073019108,Near miss,45
+tract,06073019108,Short,210
+tract,06073019109,Covered,1037
+tract,06073019109,Crisis ($0 income),3
+tract,06073019109,Extremely short,115
+tract,06073019109,Near miss,77
+tract,06073019109,Short,291
+tract,06073019110,Covered,883
+tract,06073019110,Crisis ($0 income),17
+tract,06073019110,Extremely short,285
+tract,06073019110,Near miss,52
+tract,06073019110,Short,286
+tract,06073019111,Covered,711
+tract,06073019111,Crisis ($0 income),11
+tract,06073019111,Extremely short,135
+tract,06073019111,Near miss,30
+tract,06073019111,Short,207
+tract,06073019203,Covered,512
+tract,06073019203,Crisis ($0 income),1
+tract,06073019203,Extremely short,95
+tract,06073019203,Near miss,41
+tract,06073019203,Short,218
+tract,06073019205,Covered,576
+tract,06073019205,Crisis ($0 income),13
+tract,06073019205,Extremely short,671
+tract,06073019205,Near miss,74
+tract,06073019205,Short,707
+tract,06073019206,Covered,611
+tract,06073019206,Crisis ($0 income),8
+tract,06073019206,Extremely short,251
+tract,06073019206,Near miss,74
+tract,06073019206,Short,564
+tract,06073019208,Covered,593
+tract,06073019208,Crisis ($0 income),16
+tract,06073019208,Extremely short,214
+tract,06073019208,Near miss,32
+tract,06073019208,Short,308
+tract,06073019209,Covered,675
+tract,06073019209,Crisis ($0 income),12
+tract,06073019209,Extremely short,115
+tract,06073019209,Near miss,32
+tract,06073019209,Short,216
+tract,06073019210,Covered,616
+tract,06073019210,Crisis ($0 income),13
+tract,06073019210,Extremely short,393
+tract,06073019210,Near miss,103
+tract,06073019210,Short,690
+tract,06073019301,Covered,1249
+tract,06073019301,Crisis ($0 income),32
+tract,06073019301,Extremely short,379
+tract,06073019301,Near miss,96
+tract,06073019301,Short,512
+tract,06073019303,Covered,1393
+tract,06073019303,Crisis ($0 income),13
+tract,06073019303,Extremely short,410
+tract,06073019303,Near miss,111
+tract,06073019303,Short,724
+tract,06073019304,Covered,605
+tract,06073019304,Crisis ($0 income),9
+tract,06073019304,Extremely short,137
+tract,06073019304,Near miss,67
+tract,06073019304,Short,319
+tract,06073019305,Covered,730
+tract,06073019305,Crisis ($0 income),20
+tract,06073019305,Extremely short,397
+tract,06073019305,Near miss,110
+tract,06073019305,Short,536
+tract,06073019403,Covered,1008
+tract,06073019403,Crisis ($0 income),3
+tract,06073019403,Extremely short,296
+tract,06073019403,Near miss,104
+tract,06073019403,Short,622
+tract,06073019404,Covered,239
+tract,06073019404,Crisis ($0 income),12
+tract,06073019404,Extremely short,237
+tract,06073019404,Near miss,30
+tract,06073019404,Short,273
+tract,06073019405,Covered,620
+tract,06073019405,Crisis ($0 income),12
+tract,06073019405,Extremely short,252
+tract,06073019405,Near miss,77
+tract,06073019405,Short,440
+tract,06073019406,Covered,865
+tract,06073019406,Crisis ($0 income),8
+tract,06073019406,Extremely short,240
+tract,06073019406,Near miss,91
+tract,06073019406,Short,500
+tract,06073019501,Covered,266
+tract,06073019501,Crisis ($0 income),4
+tract,06073019501,Extremely short,207
+tract,06073019501,Near miss,31
+tract,06073019501,Short,277
+tract,06073019502,Covered,354
+tract,06073019502,Crisis ($0 income),14
+tract,06073019502,Extremely short,629
+tract,06073019502,Near miss,44
+tract,06073019502,Short,494
+tract,06073019503,Covered,591
+tract,06073019503,Crisis ($0 income),9
+tract,06073019503,Extremely short,408
+tract,06073019503,Near miss,66
+tract,06073019503,Short,597
+tract,06073019601,Covered,1134
+tract,06073019601,Crisis ($0 income),15
+tract,06073019601,Extremely short,369
+tract,06073019601,Near miss,84
+tract,06073019601,Short,562
+tract,06073019602,Covered,814
+tract,06073019602,Crisis ($0 income),15
+tract,06073019602,Extremely short,346
+tract,06073019602,Near miss,49
+tract,06073019602,Short,467
+tract,06073019701,Covered,1200
+tract,06073019701,Crisis ($0 income),11
+tract,06073019701,Extremely short,527
+tract,06073019701,Near miss,146
+tract,06073019701,Short,922
+tract,06073019702,Covered,728
+tract,06073019702,Crisis ($0 income),18
+tract,06073019702,Extremely short,293
+tract,06073019702,Near miss,82
+tract,06073019702,Short,490
+tract,06073019803,Covered,1145
+tract,06073019803,Crisis ($0 income),17
+tract,06073019803,Extremely short,565
+tract,06073019803,Near miss,106
+tract,06073019803,Short,469
+tract,06073019804,Covered,912
+tract,06073019804,Crisis ($0 income),16
+tract,06073019804,Extremely short,238
+tract,06073019804,Near miss,90
+tract,06073019804,Short,326
+tract,06073019805,Covered,545
+tract,06073019805,Crisis ($0 income),43
+tract,06073019805,Extremely short,400
+tract,06073019805,Near miss,38
+tract,06073019805,Short,367
+tract,06073019808,Covered,1478
+tract,06073019808,Crisis ($0 income),24
+tract,06073019808,Extremely short,189
+tract,06073019808,Near miss,95
+tract,06073019808,Short,595
+tract,06073019809,Covered,986
+tract,06073019809,Crisis ($0 income),17
+tract,06073019809,Extremely short,258
+tract,06073019809,Near miss,56
+tract,06073019809,Short,332
+tract,06073019810,Covered,1152
+tract,06073019810,Crisis ($0 income),89
+tract,06073019810,Extremely short,579
+tract,06073019810,Near miss,69
+tract,06073019810,Short,418
+tract,06073019811,Covered,1467
+tract,06073019811,Crisis ($0 income),36
+tract,06073019811,Extremely short,318
+tract,06073019811,Near miss,121
+tract,06073019811,Short,500
+tract,06073019902,Covered,457
+tract,06073019902,Crisis ($0 income),8
+tract,06073019902,Extremely short,273
+tract,06073019902,Near miss,56
+tract,06073019902,Short,487
+tract,06073019903,Covered,735
+tract,06073019903,Crisis ($0 income),18
+tract,06073019903,Extremely short,222
+tract,06073019903,Near miss,69
+tract,06073019903,Short,450
+tract,06073019904,Covered,1346
+tract,06073019904,Crisis ($0 income),24
+tract,06073019904,Extremely short,340
+tract,06073019904,Near miss,96
+tract,06073019904,Short,638
+tract,06073019905,Covered,1082
+tract,06073019905,Crisis ($0 income),4
+tract,06073019905,Extremely short,416
+tract,06073019905,Near miss,85
+tract,06073019905,Short,507
+tract,06073020015,Covered,1631
+tract,06073020015,Crisis ($0 income),28
+tract,06073020015,Extremely short,163
+tract,06073020015,Near miss,81
+tract,06073020015,Short,232
+tract,06073020017,Covered,313
+tract,06073020017,Crisis ($0 income),4
+tract,06073020017,Extremely short,303
+tract,06073020017,Near miss,53
+tract,06073020017,Short,396
+tract,06073020019,Covered,1309
+tract,06073020019,Crisis ($0 income),57
+tract,06073020019,Extremely short,857
+tract,06073020019,Near miss,87
+tract,06073020019,Short,631
+tract,06073020021,Covered,546
+tract,06073020021,Crisis ($0 income),22
+tract,06073020021,Extremely short,561
+tract,06073020021,Near miss,61
+tract,06073020021,Short,450
+tract,06073020023,Covered,589
+tract,06073020023,Crisis ($0 income),6
+tract,06073020023,Extremely short,263
+tract,06073020023,Near miss,53
+tract,06073020023,Short,356
+tract,06073020024,Covered,827
+tract,06073020024,Crisis ($0 income),22
+tract,06073020024,Extremely short,336
+tract,06073020024,Near miss,47
+tract,06073020024,Short,354
+tract,06073020025,Covered,789
+tract,06073020025,Crisis ($0 income),35
+tract,06073020025,Extremely short,442
+tract,06073020025,Near miss,100
+tract,06073020025,Short,484
+tract,06073020026,Covered,1034
+tract,06073020026,Crisis ($0 income),8
+tract,06073020026,Extremely short,225
+tract,06073020026,Near miss,69
+tract,06073020026,Short,387
+tract,06073020028,Covered,197
+tract,06073020028,Crisis ($0 income),11
+tract,06073020028,Extremely short,382
+tract,06073020028,Near miss,39
+tract,06073020028,Short,337
+tract,06073020029,Covered,951
+tract,06073020029,Crisis ($0 income),42
+tract,06073020029,Extremely short,639
+tract,06073020029,Near miss,142
+tract,06073020029,Short,789
+tract,06073020030,Covered,1522
+tract,06073020030,Crisis ($0 income),50
+tract,06073020030,Extremely short,516
+tract,06073020030,Near miss,98
+tract,06073020030,Short,408
+tract,06073020031,Covered,1038
+tract,06073020031,Crisis ($0 income),37
+tract,06073020031,Extremely short,561
+tract,06073020031,Near miss,82
+tract,06073020031,Short,532
+tract,06073020032,Covered,1049
+tract,06073020032,Crisis ($0 income),11
+tract,06073020032,Extremely short,109
+tract,06073020032,Near miss,53
+tract,06073020032,Short,214
+tract,06073020033,Covered,827
+tract,06073020033,Crisis ($0 income),32
+tract,06073020033,Extremely short,247
+tract,06073020033,Near miss,90
+tract,06073020033,Short,384
+tract,06073020034,Covered,662
+tract,06073020034,Extremely short,48
+tract,06073020034,Near miss,31
+tract,06073020034,Short,105
+tract,06073020035,Covered,1573
+tract,06073020035,Crisis ($0 income),10
+tract,06073020035,Extremely short,230
+tract,06073020035,Near miss,66
+tract,06073020035,Short,343
+tract,06073020036,Covered,245
+tract,06073020036,Crisis ($0 income),26
+tract,06073020036,Extremely short,378
+tract,06073020036,Near miss,39
+tract,06073020036,Short,355
+tract,06073020037,Covered,511
+tract,06073020037,Crisis ($0 income),14
+tract,06073020037,Extremely short,280
+tract,06073020037,Near miss,66
+tract,06073020037,Short,493
+tract,06073020038,Covered,964
+tract,06073020038,Crisis ($0 income),9
+tract,06073020038,Extremely short,163
+tract,06073020038,Near miss,70
+tract,06073020038,Short,360
+tract,06073020039,Covered,352
+tract,06073020039,Crisis ($0 income),1
+tract,06073020039,Extremely short,61
+tract,06073020039,Near miss,23
+tract,06073020039,Short,112
+tract,06073020040,Covered,1024
+tract,06073020040,Crisis ($0 income),25
+tract,06073020040,Extremely short,250
+tract,06073020040,Near miss,41
+tract,06073020040,Short,158
+tract,06073020041,Covered,369
+tract,06073020041,Crisis ($0 income),11
+tract,06073020041,Extremely short,245
+tract,06073020041,Near miss,48
+tract,06073020041,Short,318
+tract,06073020042,Covered,918
+tract,06073020042,Crisis ($0 income),14
+tract,06073020042,Extremely short,301
+tract,06073020042,Near miss,84
+tract,06073020042,Short,457
+tract,06073020043,Covered,1260
+tract,06073020043,Crisis ($0 income),15
+tract,06073020043,Extremely short,101
+tract,06073020043,Near miss,52
+tract,06073020043,Short,317
+tract,06073020044,Covered,1942
+tract,06073020044,Crisis ($0 income),27
+tract,06073020044,Extremely short,390
+tract,06073020044,Near miss,138
+tract,06073020044,Short,524
+tract,06073020105,Covered,756
+tract,06073020105,Crisis ($0 income),27
+tract,06073020105,Extremely short,275
+tract,06073020105,Near miss,66
+tract,06073020105,Short,357
+tract,06073020106,Covered,534
+tract,06073020106,Crisis ($0 income),14
+tract,06073020106,Extremely short,217
+tract,06073020106,Near miss,46
+tract,06073020106,Short,292
+tract,06073020107,Covered,557
+tract,06073020107,Crisis ($0 income),24
+tract,06073020107,Extremely short,270
+tract,06073020107,Near miss,65
+tract,06073020107,Short,327
+tract,06073020108,Covered,390
+tract,06073020108,Crisis ($0 income),37
+tract,06073020108,Extremely short,462
+tract,06073020108,Near miss,76
+tract,06073020108,Short,557
+tract,06073020109,Covered,579
+tract,06073020109,Crisis ($0 income),13
+tract,06073020109,Extremely short,270
+tract,06073020109,Near miss,60
+tract,06073020109,Short,381
+tract,06073020110,Covered,1392
+tract,06073020110,Crisis ($0 income),52
+tract,06073020110,Extremely short,453
+tract,06073020110,Near miss,106
+tract,06073020110,Short,679
+tract,06073020111,Covered,756
+tract,06073020111,Crisis ($0 income),6
+tract,06073020111,Extremely short,155
+tract,06073020111,Near miss,47
+tract,06073020111,Short,363
+tract,06073020202,Covered,448
+tract,06073020202,Crisis ($0 income),108
+tract,06073020202,Extremely short,907
+tract,06073020202,Near miss,75
+tract,06073020202,Short,621
+tract,06073020206,Covered,325
+tract,06073020206,Crisis ($0 income),23
+tract,06073020206,Extremely short,419
+tract,06073020206,Near miss,50
+tract,06073020206,Short,473
+tract,06073020207,Covered,401
+tract,06073020207,Crisis ($0 income),18
+tract,06073020207,Extremely short,366
+tract,06073020207,Near miss,64
+tract,06073020207,Short,649
+tract,06073020208,Covered,329
+tract,06073020208,Crisis ($0 income),8
+tract,06073020208,Extremely short,201
+tract,06073020208,Near miss,23
+tract,06073020208,Short,202
+tract,06073020209,Covered,429
+tract,06073020209,Crisis ($0 income),72
+tract,06073020209,Extremely short,622
+tract,06073020209,Near miss,76
+tract,06073020209,Short,494
+tract,06073020210,Covered,674
+tract,06073020210,Crisis ($0 income),62
+tract,06073020210,Extremely short,403
+tract,06073020210,Near miss,81
+tract,06073020210,Short,474
+tract,06073020211,Covered,651
+tract,06073020211,Crisis ($0 income),50
+tract,06073020211,Extremely short,613
+tract,06073020211,Near miss,88
+tract,06073020211,Short,645
+tract,06073020213,Covered,253
+tract,06073020213,Crisis ($0 income),49
+tract,06073020213,Extremely short,441
+tract,06073020213,Near miss,52
+tract,06073020213,Short,438
+tract,06073020214,Covered,363
+tract,06073020214,Crisis ($0 income),57
+tract,06073020214,Extremely short,776
+tract,06073020214,Near miss,57
+tract,06073020214,Short,604
+tract,06073020304,Covered,1609
+tract,06073020304,Crisis ($0 income),8
+tract,06073020304,Extremely short,192
+tract,06073020304,Near miss,89
+tract,06073020304,Short,415
+tract,06073020305,Covered,1529
+tract,06073020305,Crisis ($0 income),9
+tract,06073020305,Extremely short,193
+tract,06073020305,Near miss,84
+tract,06073020305,Short,531
+tract,06073020308,Covered,863
+tract,06073020308,Crisis ($0 income),57
+tract,06073020308,Extremely short,1033
+tract,06073020308,Near miss,135
+tract,06073020308,Short,897
+tract,06073020309,Covered,860
+tract,06073020309,Crisis ($0 income),8
+tract,06073020309,Extremely short,169
+tract,06073020309,Near miss,90
+tract,06073020309,Short,378
+tract,06073020310,Covered,1205
+tract,06073020310,Crisis ($0 income),27
+tract,06073020310,Extremely short,522
+tract,06073020310,Near miss,145
+tract,06073020310,Short,738
+tract,06073020311,Covered,908
+tract,06073020311,Crisis ($0 income),12
+tract,06073020311,Extremely short,227
+tract,06073020311,Near miss,67
+tract,06073020311,Short,362
+tract,06073020312,Covered,711
+tract,06073020312,Crisis ($0 income),6
+tract,06073020312,Extremely short,423
+tract,06073020312,Near miss,85
+tract,06073020312,Short,329
+tract,06073020313,Covered,446
+tract,06073020313,Crisis ($0 income),11
+tract,06073020313,Extremely short,389
+tract,06073020313,Near miss,33
+tract,06073020313,Short,313
+tract,06073020401,Covered,528
+tract,06073020401,Crisis ($0 income),16
+tract,06073020401,Extremely short,177
+tract,06073020401,Near miss,27
+tract,06073020401,Short,156
+tract,06073020403,Covered,818
+tract,06073020403,Crisis ($0 income),7
+tract,06073020403,Extremely short,166
+tract,06073020403,Near miss,47
+tract,06073020403,Short,247
+tract,06073020404,Covered,993
+tract,06073020404,Crisis ($0 income),16
+tract,06073020404,Extremely short,325
+tract,06073020404,Near miss,148
+tract,06073020404,Short,586
+tract,06073020405,Covered,866
+tract,06073020405,Crisis ($0 income),18
+tract,06073020405,Extremely short,101
+tract,06073020405,Near miss,43
+tract,06073020405,Short,226
+tract,06073020500,Covered,497
+tract,06073020500,Crisis ($0 income),20
+tract,06073020500,Extremely short,350
+tract,06073020500,Near miss,60
+tract,06073020500,Short,399
+tract,06073020601,Covered,555
+tract,06073020601,Crisis ($0 income),43
+tract,06073020601,Extremely short,675
+tract,06073020601,Near miss,63
+tract,06073020601,Short,556
+tract,06073020602,Covered,753
+tract,06073020602,Crisis ($0 income),41
+tract,06073020602,Extremely short,412
+tract,06073020602,Near miss,107
+tract,06073020602,Short,639
+tract,06073020705,Covered,746
+tract,06073020705,Crisis ($0 income),21
+tract,06073020705,Extremely short,161
+tract,06073020705,Near miss,67
+tract,06073020705,Short,341
+tract,06073020706,Covered,1341
+tract,06073020706,Crisis ($0 income),51
+tract,06073020706,Extremely short,409
+tract,06073020706,Near miss,65
+tract,06073020706,Short,234
+tract,06073020707,Covered,658
+tract,06073020707,Crisis ($0 income),16
+tract,06073020707,Extremely short,362
+tract,06073020707,Near miss,62
+tract,06073020707,Short,479
+tract,06073020708,Covered,942
+tract,06073020708,Extremely short,123
+tract,06073020708,Near miss,49
+tract,06073020708,Short,200
+tract,06073020710,Covered,418
+tract,06073020710,Crisis ($0 income),7
+tract,06073020710,Extremely short,40
+tract,06073020710,Near miss,27
+tract,06073020710,Short,115
+tract,06073020711,Covered,782
+tract,06073020711,Crisis ($0 income),18
+tract,06073020711,Extremely short,120
+tract,06073020711,Near miss,83
+tract,06073020711,Short,222
+tract,06073020712,Covered,960
+tract,06073020712,Crisis ($0 income),51
+tract,06073020712,Extremely short,238
+tract,06073020712,Near miss,47
+tract,06073020712,Short,187
+tract,06073020801,Covered,1131
+tract,06073020801,Crisis ($0 income),2
+tract,06073020801,Extremely short,228
+tract,06073020801,Near miss,90
+tract,06073020801,Short,348
+tract,06073020805,Covered,598
+tract,06073020805,Crisis ($0 income),14
+tract,06073020805,Extremely short,181
+tract,06073020805,Near miss,76
+tract,06073020805,Short,288
+tract,06073020806,Covered,884
+tract,06073020806,Crisis ($0 income),20
+tract,06073020806,Extremely short,554
+tract,06073020806,Near miss,88
+tract,06073020806,Short,466
+tract,06073020807,Covered,528
+tract,06073020807,Crisis ($0 income),19
+tract,06073020807,Extremely short,261
+tract,06073020807,Near miss,41
+tract,06073020807,Short,193
+tract,06073020810,Covered,1015
+tract,06073020810,Crisis ($0 income),2
+tract,06073020810,Extremely short,164
+tract,06073020810,Near miss,95
+tract,06073020810,Short,404
+tract,06073020811,Covered,1427
+tract,06073020811,Crisis ($0 income),8
+tract,06073020811,Extremely short,115
+tract,06073020811,Near miss,111
+tract,06073020811,Short,366
+tract,06073020812,Covered,249
+tract,06073020812,Crisis ($0 income),9
+tract,06073020812,Extremely short,302
+tract,06073020812,Near miss,35
+tract,06073020812,Short,221
+tract,06073020813,Covered,661
+tract,06073020813,Extremely short,275
+tract,06073020813,Near miss,101
+tract,06073020813,Short,444
+tract,06073020902,Covered,501
+tract,06073020902,Crisis ($0 income),11
+tract,06073020902,Extremely short,168
+tract,06073020902,Near miss,37
+tract,06073020902,Short,237
+tract,06073020903,Covered,496
+tract,06073020903,Crisis ($0 income),29
+tract,06073020903,Extremely short,268
+tract,06073020903,Near miss,54
+tract,06073020903,Short,321
+tract,06073020904,Covered,709
+tract,06073020904,Crisis ($0 income),27
+tract,06073020904,Extremely short,148
+tract,06073020904,Near miss,45
+tract,06073020904,Short,328
+tract,06073021001,Covered,555
+tract,06073021001,Extremely short,117
+tract,06073021001,Near miss,48
+tract,06073021001,Short,358
+tract,06073021002,Covered,508
+tract,06073021002,Extremely short,77
+tract,06073021002,Near miss,30
+tract,06073021002,Short,164
+tract,06073021101,Covered,636
+tract,06073021101,Crisis ($0 income),47
+tract,06073021101,Extremely short,681
+tract,06073021101,Near miss,53
+tract,06073021101,Short,270
+tract,06073021102,Covered,256
+tract,06073021102,Crisis ($0 income),43
+tract,06073021102,Extremely short,404
+tract,06073021102,Near miss,51
+tract,06073021102,Short,245
+tract,06073021202,Covered,497
+tract,06073021202,Crisis ($0 income),10
+tract,06073021202,Extremely short,240
+tract,06073021202,Near miss,62
+tract,06073021202,Short,323
+tract,06073021204,Covered,1091
+tract,06073021204,Crisis ($0 income),29
+tract,06073021204,Extremely short,305
+tract,06073021204,Near miss,69
+tract,06073021204,Short,431
+tract,06073021205,Covered,1112
+tract,06073021205,Crisis ($0 income),54
+tract,06073021205,Extremely short,560
+tract,06073021205,Near miss,119
+tract,06073021205,Short,764
+tract,06073021206,Covered,766
+tract,06073021206,Crisis ($0 income),15
+tract,06073021206,Extremely short,78
+tract,06073021206,Near miss,56
+tract,06073021206,Short,232
+tract,06073021302,Covered,606
+tract,06073021302,Crisis ($0 income),17
+tract,06073021302,Extremely short,348
+tract,06073021302,Near miss,56
+tract,06073021302,Short,394
+tract,06073021304,Covered,569
+tract,06073021304,Crisis ($0 income),6
+tract,06073021304,Extremely short,98
+tract,06073021304,Near miss,59
+tract,06073021304,Short,224
+tract,06073021305,Covered,809
+tract,06073021305,Crisis ($0 income),4
+tract,06073021305,Extremely short,148
+tract,06073021305,Near miss,62
+tract,06073021305,Short,277
+tract,06073021306,Covered,755
+tract,06073021306,Crisis ($0 income),42
+tract,06073021306,Extremely short,343
+tract,06073021306,Near miss,77
+tract,06073021306,Short,279
+tract,06073021401,Covered,890
+tract,06073021401,Crisis ($0 income),16
+tract,06073021401,Extremely short,213
+tract,06073021401,Near miss,64
+tract,06073021401,Short,357
+tract,06073021402,Covered,732
+tract,06073021402,Crisis ($0 income),19
+tract,06073021402,Extremely short,193
+tract,06073021402,Near miss,39
+tract,06073021402,Short,260
+tract,06073021501,Covered,995
+tract,06073021501,Extremely short,49
+tract,06073021501,Near miss,25
+tract,06073021501,Short,154
+tract,06073021502,Covered,1898
+tract,06073021502,Crisis ($0 income),41
+tract,06073021502,Extremely short,551
+tract,06073021502,Near miss,100
+tract,06073021502,Short,639
+tract,06073021600,Covered,429
+tract,06073021600,Crisis ($0 income),20
+tract,06073021600,Extremely short,186
+tract,06073021600,Near miss,37
+tract,06073021600,Short,272
+tract,06073021800,Covered,608
+tract,06073021800,Crisis ($0 income),5
+tract,06073021800,Extremely short,51
+tract,06073021800,Near miss,21
+tract,06073021800,Short,105
+tract,06073021900,Covered,185
+tract,06073021900,Crisis ($0 income),12
+tract,06073021900,Extremely short,289
+tract,06073021900,Near miss,30
+tract,06073021900,Short,226
+tract,06073022000,Covered,611
+tract,06073022000,Crisis ($0 income),15
+tract,06073022000,Extremely short,367
+tract,06073022000,Near miss,101
+tract,06073022000,Short,569
+tract,06073022101,Covered,696
+tract,06073022101,Extremely short,67
+tract,06073022101,Near miss,20
+tract,06073022101,Short,118
+tract,06073022102,Covered,1613
+tract,06073022102,Crisis ($0 income),30
+tract,06073022102,Extremely short,458
+tract,06073022102,Near miss,114
+tract,06073022102,Short,550
