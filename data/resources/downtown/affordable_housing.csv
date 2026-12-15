@@ -1,0 +1,42 @@
+id,name,kind,address,zip,units,low_income_units,year,serves,operator,lat,lng
+h0,Estrella Del Mercado,Tax-credit (LIHTC),1985 National Ave,92113,91,91,2012.0,Families,,32.699717,-117.143967
+h1,La Entrada Family Housing,Tax-credit (LIHTC),1755 Logan Ave,92113,85,84,2009.0,Families,,32.703329,-117.146687
+h2,Los Vientos,Tax-credit (LIHTC),1629 National Ave,92113,89,88,2009.0,Families,,32.703583,-117.14961199999999
+h3,Victoria At Comm22 (Fka Comm Senior),HUD-assisted + Tax-credit (LIHTC),690 Beardsley St,92113,70,69,2015.0,Seniors,Brighthaven Communities Ltd,32.704392999999996,-117.144499
+h4,Gateway Family Apts I,Tax-credit (LIHTC),1605 Logan Ave,92113,42,41,2008.0,Families,,32.7048,-117.149374
+h5,Paseo At Comm22 (Fka Comm22 Family Housing),Tax-credit (LIHTC),2225 Commercial St,92113,130,128,2014.0,Families,,32.705020999999995,-117.143655
+h6,Village Place Apts,Tax-credit (LIHTC),,92101,46,46,1997.0,,,32.705442999999995,-117.148742
+h7,Villa Harvey Mandel,Tax-credit (LIHTC),72 17Th St,92101,90,90,2003.0,,,32.705627,-117.148742
+h8,15Th & Commercial,Tax-credit (LIHTC),1501 Imperial Ave,92101,139,139,2011.0,,,32.706113,-117.150316
+h9,Studio 15,Tax-credit (LIHTC),1475 Imperial Ave,92101,275,274,2009.0,,,32.706112,-117.150755
+h10,Hacienda Townhomes,Tax-credit (LIHTC),350 17Th St,92101,52,51,1994.0,Families,,32.708400000000005,-117.148723
+h11,Lillian Place,Tax-credit (LIHTC),1437 J St,92101,74,59,2006.0,Families,,32.709243,-117.151317
+h12,Metro Hotel,Tax-credit (LIHTC),435 15Th St,92101,136,136,1990.0,,,32.709758,-117.150169
+h13,Metro Hotel Ii,Tax-credit (LIHTC),434 13Th St,92101,57,57,1990.0,,,32.709761,-117.153013
+h14,Ccba Senior Garden,Tax-credit (LIHTC),438 3Rd Ave,92101,45,44,1999.0,Seniors,,32.70991,-117.162124
+h15,Wakeland Parkside Terrace,Tax-credit (LIHTC),515 13Th St,92101,77,76,2009.0,,,32.710603,-117.152636
+h16,Market Square Manor,Tax-credit (LIHTC),525 14Th St,92101,200,198,2003.0,,,32.710688999999995,-117.15172799999999
+h17,Lincoln Hotel,Tax-credit (LIHTC),536 5Th Ave,92101,41,41,1998.0,,,32.710789,-117.160329
+h18,Alpha Square,Tax-credit (LIHTC),550 14Th St,92101,150,148,2015.0,,,32.710927,-117.152117
+h19,Island Village Apts,Tax-credit (LIHTC),1245 Market St,92101,280,280,2003.0,,,32.711317,-117.15334899999999
+h20,16Th & Market Apts,Tax-credit (LIHTC),1550 Market St,92101,136,134,2009.0,Families,,32.711683,-117.14992699999999
+h21,Lions Community Manor,HUD-assisted,310 Market St                                     ,92101,131,129,,,Royal Property Management Group Inc,32.711701999999995,-117.161835
+h22,Horton House,HUD-assisted,333 G St                                          ,92101,153,150,,,INTERFAITH HOUSING ASSISTANCE CORP.,32.712382,-117.161903
+h23,The Leah Residence 9Th & F Street Apts,Tax-credit (LIHTC),798 9Th Ave,92101,24,23,2005.0,,,32.71356,-117.156705
+h24,26Th St Apts,Tax-credit (LIHTC),801 26Th St,92102,8,8,1988.0,,,32.713981,-117.138001
+h25,Silvercrest San Diego,HUD-assisted,727 E St                                          ,92101,125,124,,,"The Salvation Army, a California Corporation",32.714497,-117.1581
+h26,Celadon At 9Th And Broadway,Tax-credit (LIHTC),929 9Th Ave,92101,129,128,2015.0,,,32.715015,-117.15633
+h27,Columbia Tower,HUD-assisted,904 State St                                      ,92101,150,148,,,"GK Management Co., Inc.",32.714982,-117.166694
+h28,San Diego Square,HUD-assisted + Tax-credit (LIHTC),1055 9Th Ave,92101,156,154,2015.0,Seniors,CONAM Management Corporation,32.716269,-117.156341
+h29,Beacon Apartments,Tax-credit (LIHTC),1425 C St,92101,44,43,2019.0,"People experiencing homelessness, People with disabilities",,32.716617,-117.151576
+h30,Ten Fifty B Apts Phase I,Tax-credit (LIHTC),1050 B St,92101,118,117,2010.0,Families,,32.717977,-117.15518399999999
+h31,Connections Housing,Tax-credit (LIHTC),1250 6Th Ave,92101,92,89,2012.0,,,32.718500999999996,-117.159485
+h32,Sanford Hotel,Tax-credit (LIHTC),1301 5Th Ave,92101,130,130,1989.0,Seniors,,32.718846,-117.159997
+h33,Tousst Teen Center,Tax-credit (LIHTC),1404 5Th Ave,92101,21,21,1998.0,,,32.71994,-117.160391
+h34,Atmosphere Ii,Tax-credit (LIHTC),1453 4Th Ave,92101,105,103,2017.0,Families,,32.720517,-117.16130000000001
+h35,Luther Tower,Tax-credit (LIHTC),1455 2Nd Ave,92101,200,198,2018.0,,,32.720537,-117.162752
+h36,Cathedral Plaza,HUD-assisted,1551 3Rd Ave                                      ,92101,223,172,,,Royal Property Management Group Inc,32.721432,-117.162218
+h37,Little Italy Family Housing,Tax-credit (LIHTC),1528 India St Apt 5,92101,37,15,1999.0,,,32.721384,-117.168482
+h38,Cedar Gateway,Tax-credit (LIHTC),1612 6Th Ave,92101,65,63,2012.0,Families,,32.722341,-117.159515
+h39,Westminster Manor,HUD-assisted + Tax-credit (LIHTC),1730 3Rd Ave,92101,156,150,2015.0,Seniors,CONAM Management Corporation,32.723459999999996,-117.162233
+h40,New Palace Hotel,Tax-credit (LIHTC),1814 5Th Ave,92101,80,80,1991.0,Seniors,,32.724416999999995,-117.160421

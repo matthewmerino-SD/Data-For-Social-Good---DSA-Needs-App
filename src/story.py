@@ -282,13 +282,22 @@ MODEL_ODDS = {"Each child 4 to 5": 1.35, "Each child 6 to 11": 1.34, "Each extra
               "Each toddler (1 to 3)": 1.17, "Each infant": 1.13, "Each teenager (12 to 18)": 1.04}
 MODEL_AUC = 0.60
 
+ACCENT = "#c2410c"  # Insights: dark orange, alternating with ACCENT_LIGHT; red big numbers stay on the Home page
+ACCENT_LIGHT = "#f08c00"
 TAKEAWAY_CSS = f"""<style>
-.kt-grid {{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin:4px 0 22px;}}
-.kt {{background:#fff; border:1px solid #e3e8ef; border-left:5px solid {RED}; border-radius:12px; padding:14px 16px;}}
-.kt .n {{font-size:2.1rem; font-weight:800; color:{RED}; line-height:1.15; margin-bottom:6px;}}
-.kt .h {{font-size:1.02rem; font-weight:700; color:#1f2328; line-height:1.3; margin-bottom:6px;}}
-.kt .t {{font-size:.92rem; color:#4a535e; line-height:1.45;}}
-.kt .s {{font-size:.78rem; color:{MUTED}; margin-top:8px;}}
+.kt-grid {{display:flex; flex-direction:column; background:#fff; border:1px solid #e3e8ef; border-radius:12px;
+  margin:2px 0 18px; overflow:hidden;}}
+.kt {{display:grid; grid-template-columns:150px minmax(0,1fr); column-gap:18px; align-items:center;
+  padding:7px 16px; border-left:4px solid {ACCENT};}}
+.kt + .kt {{border-top:1px solid #eef0f3;}}
+.kt .n {{grid-row:1 / span 2; font-size:1.45rem; font-weight:800; color:{ACCENT}; line-height:1.15;
+  overflow-wrap:anywhere;}}
+.kt .h {{font-size:.95rem; font-weight:700; color:#1f2328; line-height:1.3;}}
+.kt .t {{font-size:.86rem; color:#4a535e; line-height:1.4;}}
+.kt .s {{color:{MUTED}; font-size:.78rem;}}
+.kt:nth-child(even) {{border-left-color:{ACCENT_LIGHT};}}
+.kt:nth-child(even) .n {{color:{ACCENT_LIGHT};}}
+@media (max-width: 700px) {{ .kt {{grid-template-columns:1fr;}} .kt .n {{grid-row:auto;}} }}
 </style>"""
 
 
@@ -326,8 +335,8 @@ def takeaways(o, hh):
 
 
 def takeaways_html(items):
-    cards = "".join(f'<div class="kt"><div class="n">{n}</div><div class="h">{h}</div><div class="t">{t}</div>'
-                    f'<div class="s">Source: {s}</div></div>' for n, h, t, s in items)
+    cards = "".join(f'<div class="kt"><div class="n">{n}</div><div class="h">{h}</div><div class="t">{t} '
+                    f'<span class="s">· Source: {s}</span></div></div>' for n, h, t, s in items)
     return TAKEAWAY_CSS + f'<div class="kt-grid">{cards}</div>'
 
 
@@ -350,10 +359,10 @@ def chart_robust_checks(r):
     labels = [l for l, _, _ in rows][::-1]
     vals = [v for _, v, _ in rows][::-1]
     groups = [g for _, _, g in rows][::-1]
-    colors = [RED if g == "Main" else (BLUE if v > 1 else GRAY) for v, g in zip(vals, groups)]
+    colors = [ACCENT if g == "Main" else (BLUE if v > 1 else GRAY) for v, g in zip(vals, groups)]
     fig = go.Figure()
     b = r["bootstrap"]
-    fig.add_vrect(x0=b["low"], x1=b["high"], fillcolor="rgba(196,80,92,.12)", line_width=0)
+    fig.add_vrect(x0=b["low"], x1=b["high"], fillcolor="rgba(194,65,12,.10)", line_width=0)
     fig.add_vline(x=1, line=dict(color="#3d4651", width=1))
     for y, v in zip(labels, vals):
         fig.add_trace(go.Scatter(x=[1, v], y=[y, y], mode="lines", line=dict(color="#d5dae1", width=3),
@@ -402,9 +411,9 @@ def chart_robust_ml(r):
     fig.add_trace(go.Scatter(x=before, y=labels, mode="markers+text", marker=dict(size=12, color="#8a96a3"),
                              text=[f"{v:.0%}" for v in before], textposition="middle left", cliponaxis=False,
                              textfont=dict(color=MUTED), hovertemplate="%{y}<br>Now: %{x:.1%}<extra></extra>"))
-    fig.add_trace(go.Scatter(x=after, y=labels, mode="markers+text", marker=dict(size=12, color=RED),
+    fig.add_trace(go.Scatter(x=after, y=labels, mode="markers+text", marker=dict(size=12, color=ACCENT),
                              text=[f"{v:.0%}" for v in after], textposition="middle right", cliponaxis=False,
-                             textfont=dict(color=RED),
+                             textfont=dict(color=ACCENT),
                              hovertemplate="%{y}<br>With one more child: %{x:.1%}<extra></extra>"))
     lo, hi = min(before + after), max(before + after)
     fig.update_xaxes(range=[max(0, lo - 0.07), hi + 0.07], tickformat=".0%", title="Chance of being missed",
@@ -550,5 +559,5 @@ def wow_facts(hh):
 def wow_html(items):
     cards = "".join(f'<div class="kt kt-b"><div class="n">{n}</div><div class="h">{h}</div><div class="t">{t}</div>'
                     f'</div>' for n, h, t in items)
-    return (TAKEAWAY_CSS + f"<style>.kt-b {{border-left-color:{BLUE};}} .kt-b .n {{color:{INK};}}</style>"
+    return (TAKEAWAY_CSS +
             f'<div class="kt-grid">{cards}</div>')

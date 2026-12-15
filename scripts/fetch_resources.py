@@ -14,6 +14,7 @@ Sources (all public):
   childcare centers         SANDAG, from CA Community Care Licensing
   rent index by ZIP         Zillow Observed Rent Index (ZORI), Zillow Research
   ZIP outlines              US Census 2020 ZCTA cartographic boundaries (needs geopandas)
+  affordable housing        HUD: tax-credit (LIHTC), public housing and HUD-assisted multifamily properties
   health clinics            HRSA Health Center Service Delivery Sites (federally funded, sliding-scale fees)
   transit stops             SANDAG regional GTFS transit stops (MTS and NCTD)
   rental listings           RentCast API, only if RENTCAST_API_KEY is in .streamlit/secrets.toml
@@ -46,6 +47,13 @@ ZORI_URLS = [
 ]
 ZCTA_URLS = [
     "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_zcta520_500k.zip",
+]
+HUD_LAYERS = [
+    ("Tax-credit (LIHTC)", "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/LIHTC/FeatureServer/0/query"),
+    ("Public housing", "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/"
+                       "Public_Housing_Developments/FeatureServer/0/query"),
+    ("HUD-assisted", "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/"
+                     "MULTIFAMILY_PROPERTIES_ASSISTED/FeatureServer/0/query"),
 ]
 HRSA_URL = "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv"
 TRANSIT_URL = "https://geo.sandag.org/server/rest/services/Hosted/Transit_Stops_GTFS/FeatureServer/0/query"
@@ -268,6 +276,69 @@ out center tags;"""))
     return {"clinics": len(out)}
 
 
+def _first(df, names, default=""):
+    for n in names:
+        if n in df.columns:
+            return df[n]
+    return pd.Series(default, index=df.index)
+
+
+def fetch_affordable(area):
+    t0 = step("HUD affordable housing (tax-credit, public housing, HUD-assisted)")
+    parts = []
+    for kind, url in HUD_LAYERS:
+        try:
+            df = arcgis(url, area)
+        except Exception as e:  # noqa: BLE001
+            print(f"  {kind}: failed ({type(e).__name__}: {e})")
+            continue
+        if df.empty:
+            print(f"  {kind}: 0 properties")
+            continue
+        target = pd.Series("", index=df.index)
+        for col, label in [("TRGT_ELD", "Seniors"), ("TRGT_FAM", "Families"), ("TRGT_DIS", "People with disabilities"),
+                           ("TRGT_HML", "People experiencing homelessness")]:
+            if col in df.columns:
+                hit = df[col].astype(str).isin(["1", "1.0", "Y"])
+                target = target.where(~hit, (target + ", " + label).str.lstrip(", "))
+        out = pd.DataFrame({
+            "name": _first(df, ["PROJECT", "PROJECT_NAME", "PROPERTY_NAME_TEXT"]).astype(str).str.title(),
+            "kind": kind,
+            "address": _first(df, ["STD_ADDR", "PROJ_ADD", "ADDRESS_LINE1_TEXT"]).astype(str).str.title(),
+            "zip": _first(df, ["STD_ZIP5", "PROJ_ZIP", "ZIP_CODE"]).astype(str).str[:5],
+            "units": pd.to_numeric(_first(df, ["N_UNITS", "TOTAL_UNITS", "TOTAL_DWELLING_UNITS", "TOTAL_UNIT_COUNT"],
+                                          None), errors="coerce"),
+            "low_income_units": pd.to_numeric(_first(df, ["LI_UNITS", "TOTAL_ASSISTED_UNIT_COUNT", "ACC_UNITS",
+                                                         "TOTAL_UNITS"], None), errors="coerce"),
+            "year": pd.to_numeric(_first(df, ["YR_PIS"], None), errors="coerce"),
+            "serves": target,
+            "operator": _first(df, ["FORMAL_PARTICIPANT_NAME", "MGMT_AGENT_ORG_NAME", "COMPANY"]).astype(str),
+            "lat": pd.to_numeric(_first(df, ["LAT"], None), errors="coerce").fillna(df["_y"]),
+            "lng": pd.to_numeric(_first(df, ["LON"], None), errors="coerce").fillna(df["_x"]),
+        })
+        out = out[area.contains(out["lat"], out["lng"])]
+        print(f"  {kind}: {len(out)} properties, {out['low_income_units'].sum():,.0f} income-restricted units")
+        parts.append(out)
+    if not parts:
+        raise RuntimeError("no HUD layer could be read")
+    a = pd.concat(parts, ignore_index=True)
+    a["year"] = a["year"].where(a["year"].between(1950, 2100))
+    # the same building often appears as both tax-credit and HUD-assisted: keep one row, list both programs
+    a["k"] = a["lat"].round(4).astype(str) + a["lng"].round(4).astype(str)
+    a = a.sort_values("low_income_units", ascending=False).groupby("k", as_index=False).agg(
+        name=("name", "first"), kind=("kind", lambda s: " + ".join(sorted(set(s)))), address=("address", "first"),
+        zip=("zip", "first"), units=("units", "max"), low_income_units=("low_income_units", "max"),
+        year=("year", "max"), serves=("serves", lambda s: ", ".join(sorted({x for v in s for x in str(v).split(", ")
+                                                                         if x and x != "nan"}))),
+        operator=("operator", "first"), lat=("lat", "first"), lng=("lng", "first"))
+    a.insert(0, "id", "h" + a.index.astype(str))
+    a = a.drop(columns="k")
+    print(f"  {len(a)} properties after merging duplicates, {a['low_income_units'].sum():,.0f} income-restricted "
+          f"units ({time.time() - t0:.0f}s)")
+    save(a, area, "affordable")
+    return {"affordable": len(a)}
+
+
 def fetch_transit(area):
     t0 = step("SANDAG transit stops")
     df = arcgis(TRANSIT_URL, area)
@@ -368,7 +439,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--area", default=DEFAULT_AREA, choices=sorted(AREAS))
     ap.add_argument("--skip", nargs="*", default=[],
-                    help="any of: osm encampments snap childcare clinics transit zori zcta rentals")
+                    help="any of: osm encampments snap childcare clinics transit affordable zori zcta rentals")
     a = ap.parse_args()
     area = AREAS[a.area]
     print(f"Fetching layers for {area.name}")
@@ -377,6 +448,7 @@ def main():
     meta.update({"area": area.key, "area_name": area.name})
     jobs = [("osm", fetch_osm), ("encampments", fetch_encampments), ("snap", fetch_snap),
             ("childcare", fetch_childcare), ("clinics", fetch_clinics), ("transit", fetch_transit),
+            ("affordable", fetch_affordable),
             ("zori", fetch_zori),
             ("zcta", lambda ar: fetch_zcta(ar, list(ar.zips))), ("rentals", fetch_rentals)]
     failed = []

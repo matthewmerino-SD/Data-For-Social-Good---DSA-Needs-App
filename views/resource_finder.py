@@ -57,10 +57,11 @@ TOPICS = {t.key: t for t in [
           ("leftovers", "hotspots", "meals", "snap", "restaurants"), ("leftovers", "hotspots", "meals"),
           "Households below budget"),
     Topic("housing", "Housing", "🏠", "#1f6fb2", "#0d2440 0%,#143a63 55%,#1b4f86 100%",
-          "Find rentals a basic budget can actually afford.",
-          "Rent is the biggest cost in the living budget. See typical rent by ZIP, and with a listings key, newly "
-          "listed rentals that fit the budget, close to transit.",
-          ("rentals", "transit", "hotspots"), ("rentals",), "Rent by ZIP"),
+          "Find housing a basic budget can actually afford.",
+          "Rent is the biggest cost in the living budget. See every income-restricted apartment building, typical "
+          "rent by ZIP, where rent takes over half of income, and (with a listings key) newly listed rentals.",
+          ("affordable", "rentals", "transit", "hotspots"), ("affordable", "rentals"),
+          "Severe rent burden (rent over 50% of income)"),
     Topic("childcare", "Childcare", "🧸", "#7b4fb3", "#2a1747 0%,#432672 55%,#5c3796 100%",
           "See where childcare is, and where young families are.",
           "Licensed childcare centers sized by how many children they can take, over the share of families "
@@ -77,8 +78,10 @@ TOPICS = {t.key: t for t in [
           ("transit", "meals", "clinics", "childcare"), ("transit", "meals", "clinics"), "Households below budget"),
     Topic("all", "All resources", "🗺️", "#0f766e", "#073b37 0%,#0b5750 55%,#0f766e 100%",
           "Every resource on one map.",
-          "Leftover food, need hot spots, pantries, SNAP stores, childcare, clinics, transit and rentals together.",
-          ("leftovers", "hotspots", "meals", "snap", "childcare", "clinics", "transit", "rentals", "restaurants"),
+          "Leftover food, need hot spots, pantries, SNAP stores, affordable housing, childcare, clinics and transit "
+          "together.",
+          ("leftovers", "hotspots", "meals", "snap", "affordable", "childcare", "clinics", "transit", "rentals",
+           "restaurants"),
           ("leftovers", "hotspots", "meals", "childcare", "clinics"), "Households below budget"),
 ]}
 
@@ -131,11 +134,12 @@ st.html(f"""<style>
 # ------------------------------------------------------------------ data
 area = R.AREAS[ss.get("rf_area", R.DEFAULT_AREA)]
 D = R.load(area.key)
-SOURCES = ["restaurants", "meals", "snap", "childcare", "encampments", "zori", "rentals", "clinics", "transit"]
+SOURCES = ["restaurants", "meals", "snap", "childcare", "encampments", "zori", "rentals", "clinics", "transit",
+           "affordable"]
 have = {k: D[k] is not None for k in SOURCES}
 LAYER_SOURCE = {"leftovers": "restaurants", "restaurants": "restaurants", "hotspots": "encampments", "meals": "meals",
                 "snap": "snap", "childcare": "childcare", "rentals": "rentals", "clinics": "clinics",
-                "transit": "transit"}
+                "transit": "transit", "affordable": "affordable"}
 
 if not any(have.values()):
     st.markdown(f"""<div class="rf-note"><b>The map data for {area.name} hasn't been downloaded yet.</b><br>
@@ -148,6 +152,7 @@ now = datetime.now()
 enc = D["encampments"]
 enc_now = enc["date"].max() if enc is not None else None
 meals, clinics, transit, cc, snap = D["meals"], D["clinics"], D["transit"], D["childcare"], D["snap"]
+aff = D["affordable"]
 rent_budget = budget.get("housing", float("nan"))
 zori = R.zori_latest(D["zori"])
 zori_area = zori[zori["zip"].isin(area.zips)] if not zori.empty else zori
@@ -220,14 +225,19 @@ if tk == "food":
     ]
 elif tk == "housing":
     ok = rentals[rentals["within_budget"]] if rentals is not None else None
+    li_units = float(aff["low_income_units"].sum()) if aff is not None else float("nan")
+    short_hh = budget.get("households", 0) * budget.get("pct_short", 0)
     stats = [
-        (money(zori_area["rent"].median()) if not zori_area.empty else "n/a", "typical asking rent in these ZIPs (Zillow)"),
-        (money(rent_budget), "average housing cost in the living budget here"),
+        (f"{cnt(aff)}", "income-restricted apartment buildings (tax-credit, public housing, HUD-assisted)"),
+        (f"{li_units:,.0f}" if li_units == li_units else "n/a", "affordable units in them"),
+        (f"{li_units / short_hh * 100:.0f}" if short_hh and li_units == li_units else "n/a",
+         "affordable units for every 100 households here that can't cover their budget"),
+        (money(zori_area["rent"].median()) if not zori_area.empty else "n/a",
+         f"typical asking rent in these ZIPs, vs. {money(rent_budget)} in the living budget"),
         (pct(budget.get("burden50")), "of households would pay over half their income in rent"),
-        (f"{len(ok)}" if ok is not None else "Add key", "listings at or under your max rent" if ok is not None
-         else "live rental listings need a RentCast key (see Listings tab)"),
-        (f"{int(ok['is_new'].sum())}" if ok is not None else "n/a", "of those listed in the last 14 days"),
     ]
+    if ok is not None:
+        stats[-1] = (f"{len(ok)}", "listed rentals at or under your max rent")
 elif tk == "childcare":
     stats = [
         (f"{cnt(cc)}", "licensed childcare centers"),
@@ -324,6 +334,12 @@ def dot(lat, lng, color, radius, tip, kind, pid, outline="#ffffff", weight=1.5):
     points.append((lat, lng, kind, pid))
 
 
+if "affordable" in shown and aff is not None:
+    for _, r in aff.iterrows():
+        u = r["low_income_units"] if r["low_income_units"] == r["low_income_units"] else 0
+        dot(r["lat"], r["lng"], R.LAYER["affordable"].color, 5 + min(u, 300) / 30,
+            f"<b>{esc(r['name'])}</b><br>{esc(r['kind'])} · {u:,.0f} affordable units", "affordable", r["id"],
+            outline="#ffffff")
 if "transit" in shown and transit is not None:
     for _, r in transit.iterrows():
         dot(r["lat"], r["lng"], R.LAYER["transit"].color, 6 if r["station"] else 3,
@@ -461,7 +477,7 @@ with right:
         else:
             layer = {"meal": "meals", "rental": "rentals", "restaurant": "restaurants", "clinic": "clinics"}.get(kind, kind)
             src = {"meal": meals, "snap": snap, "childcare": cc, "rental": rentals, "restaurant": D["restaurants"],
-                   "clinic": clinics, "transit": transit}[kind]
+                   "clinic": clinics, "transit": transit, "affordable": aff}[kind]
             r = src.set_index("id").loc[pid]
             if isinstance(r, pd.DataFrame):
                 r = r.iloc[0]
@@ -483,6 +499,12 @@ with right:
                 rows = [("Rent", f"{money(r['price'])}/mo"), ("Bedrooms", f"{r['beds']:.0f}"),
                         ("Listed", "n/a" if dl != dl else "today" if dl < 1 else f"{dl:.0f} day{'s' if dl >= 2 else ''} ago"),
                         ("Avg. housing in living budget", f"{money(rent_budget)}/mo")]
+                extra = stops()
+            elif kind == "affordable":
+                num = lambda v, f="{:,.0f}": f.format(v) if v == v else "n/a"  # noqa: E731
+                rows = [("Program", esc(r["kind"])), ("Affordable units", num(r["low_income_units"])),
+                        ("Total units", num(r["units"])), ("Opened", num(r["year"], "{:.0f}")),
+                        ("Serves", esc(r.get("serves")) or "General")]
                 extra = stops()
             elif kind == "clinic":
                 rows = [("Run by", esc(r.get("operator")) or "n/a"), ("Phone", esc(r.get("phone")) or "not listed"),
@@ -543,6 +565,10 @@ def about(*parts):
         "hotspots": "<b>Need hot spots.</b> Encampment reports to the City of San Diego's Get It Done app (open data), "
                     "grouped into cells about 200 m across; a hot spot needs at least 3 reports in the period. Reports "
                     "show where people called the City, not a full count, and individual reports are never shown.",
+        "affordable": "<b>Affordable housing.</b> HUD's databases of tax-credit (LIHTC), public housing and HUD-assisted "
+                      "properties. Units are income-restricted (usually for households under 60% to 80% of area median "
+                      "income) and often have waitlists; listing here doesn't mean a unit is open. A building in more "
+                      "than one program appears once.",
         "housing": "<b>Rent.</b> Typical asking rent by ZIP is the Zillow Observed Rent Index. Rental listings come from "
                    "RentCast. The living budget's housing cost is an average across all household sizes, so compare a "
                    "listing with the budget for a household that fits it.",
@@ -634,7 +660,25 @@ if tk == "food":
         about("food", "hotspots")
 
 elif tk == "housing":
-    t1, t2, t3 = st.tabs(["Listings", "Rent by ZIP vs. the budget", "About the data"])
+    t0, t1, t2, t3 = st.tabs(["Affordable housing", "Listings", "Rent by ZIP vs. the budget", "About the data"])
+    with t0:
+        if aff is None:
+            st.info("Affordable housing hasn't been downloaded yet. Run `fetch_resources.bat` to add it.")
+        else:
+            by = aff.groupby("kind").agg(n=("id", "size"), u=("low_income_units", "sum")).sort_values("u", ascending=False)
+            st.markdown(f"**{len(aff)} buildings with {aff['low_income_units'].sum():,.0f} income-restricted units** in "
+                        f"{area.name}. Affordable units usually have waitlists, so this shows where they are, not "
+                        f"which are open; the operators listed are who to call.")
+            hbar(list(by.index), list(by["u"]), R.LAYER["affordable"].color, "Affordable units by program",
+                 fmt=lambda v: f"{v:,.0f}")
+            a2 = aff.copy()
+            if transit is not None:
+                a2["near_stop_min"] = R.walk_minutes(R.miles(a2["lat"].values[:, None], a2["lng"].values[:, None],
+                                                             transit["lat"].values[None, :],
+                                                             transit["lng"].values[None, :]).min(axis=1)).round()
+            table(a2.sort_values("low_income_units", ascending=False),
+                  {"name": "Building", "kind": "Program", "low_income_units": "Affordable units", "units": "Total units",
+                   "serves": "Serves", "address": "Address", "near_stop_min": "Walk to transit (min)"}, 420)
     with t1:
         if rentals is None:
             rentcast_howto()
@@ -661,7 +705,7 @@ elif tk == "housing":
             st.caption("Rent change over the past year: " + ", ".join(
                 f"{r.zip} {r.change_1y:+.1%}" for r in zz.itertuples()))
     with t3:
-        about("housing", "transport")
+        about("affordable", "housing", "transport")
 
 elif tk == "childcare":
     t1, t2 = st.tabs(["Centers", "About the data"])
@@ -723,7 +767,8 @@ else:
     with t1:
         rows = [(R.LAYER[k].label, len(df)) for k, df in
                 [("leftovers", posts), ("hotspots", spots), ("meals", meals), ("snap", snap), ("childcare", cc),
-                 ("clinics", clinics), ("transit", transit), ("rentals", rentals)] if df is not None and len(df)]
+                 ("clinics", clinics), ("transit", transit), ("affordable", aff), ("rentals", rentals)]
+                if df is not None and len(df)]
         hbar([r[0] for r in rows], [r[1] for r in rows], T.accent, "Places in the pilot area", fmt=lambda v: f"{v:,.0f}")
     with t2:
-        about("food", "hotspots", "housing", "childcare", "healthcare", "transport")
+        about("food", "hotspots", "affordable", "housing", "childcare", "healthcare", "transport")

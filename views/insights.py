@@ -98,7 +98,7 @@ with tab6:
         st.html(story.TAKEAWAY_CSS + f"""<div class="kt-grid">
 <div class="kt"><div class="n">{n_up} of {len(checks)}</div><div class="h">checks find that children aged 4 to 11 raise the
 odds of being missed</div><div class="t">We reran the model by income level, by region, by number of adults and with
-different inputs. The effect points the same way almost everywhere.</div></div>
+different inputs. The effect points the same way {'every time' if n_up == len(checks) else 'almost every time'}.</div></div>
 <div class="kt"><div class="n">×{b['low']:.2f} to ×{b['high']:.2f}</div><div class="h">range for the main result
 when we resample the data</div><div class="t">{b['draws']} random resamples of 150,000 households. The effect never
 drops to ×1.0 (no effect), so it isn't a fluke of one sample.</div></div>
@@ -111,7 +111,7 @@ direction and finds an even larger effect. It is only slightly better at picking
         st.markdown("#### 1. Does the effect hold at every income level and household setup?")
         st.caption("Each dot is the same logistic regression run on a different slice of households or with different "
                    "inputs. Right of the black line (×1.0) means each child aged 4 to 11 raises the odds of being "
-                   "missed. The red dot and shaded band are the main result and its resampling range.")
+                   "missed. The orange dot and shaded band are the main result and its resampling range.")
         st.plotly_chart(story.chart_robust_checks(r), use_container_width=True, config=NOBAR)
         bands = {x["label"]: x for x in r["income_bands"]}
         flat = [x["label"] for x in r["income_bands"] if not x["odds_ratio"]]

@@ -59,7 +59,8 @@ class Layer:
     @property
     def chip(self):  # colored dot that matches the map, for buttons and legends
         return {"leftovers": "🟢", "hotspots": "🔴", "meals": "🟠", "snap": "🟤", "childcare": "🟣",
-                "rentals": "🔵", "restaurants": "⚪", "clinics": "🟡", "transit": "⚫"}[self.key] + " " + self.label
+                "rentals": "🔵", "restaurants": "⚪", "clinics": "🟡", "transit": "⚫",
+                "affordable": "🏘️"}[self.key] + " " + self.label
 
 
 LAYERS = [
@@ -69,6 +70,8 @@ LAYERS = [
     Layer("meals", "Pantries & meal sites", "#f08c00", "Food banks, pantries, soup kitchens and shelters"),
     Layer("snap", "SNAP / EBT stores", "#8c564b", "Stores that accept CalFresh (SNAP) benefits"),
     Layer("childcare", "Childcare centers", "#7b4fb3", "Licensed childcare centers and their capacity"),
+    Layer("affordable", "Affordable housing", "#0b7285",
+          "Income-restricted apartments: tax-credit (LIHTC), public housing and HUD-assisted properties"),
     Layer("rentals", "Rentals", "#1f6fb2", "Rental listings, highlighted when new and within budget"),
     Layer("clinics", "Health clinics", "#e0b000",
           "Community health centers: federally funded clinics that charge on a sliding scale by income"),
@@ -82,6 +85,7 @@ FILES = {
     "restaurants": "restaurants.csv", "meals": "meal_sites.csv", "snap": "snap_stores.csv",
     "childcare": "childcare.csv", "encampments": "encampment_reports.csv", "zori": "zori.csv",
     "rentals": "rentals.csv", "clinics": "clinics.csv", "transit": "transit_stops.csv",
+    "affordable": "affordable_housing.csv",
     "zcta": "zcta.geojson", "meta": "meta.json",
 }
 
@@ -118,7 +122,7 @@ def _csv(area_key, key, **kw):
 def load(area_key):
     """All layers for an area as a dict of DataFrames (None when a source wasn't downloaded)."""
     out = {k: _csv(area_key, k) for k in ["restaurants", "meals", "snap", "childcare", "encampments",
-                                         "zori", "rentals", "clinics", "transit"]}
+                                         "zori", "rentals", "clinics", "transit", "affordable"]}
     extra = area_dir(area_key) / "meal_sites_extra.csv"   # hand-added meal providers (edit in Excel)
     if extra.exists():
         x = pd.read_csv(extra, dtype={"id": str, "zip": str}).dropna(subset=["lat", "lng"])

@@ -22,7 +22,7 @@ st.markdown("""
 - **Resource Finder** (pilot: Downtown & East Village): restaurants and meal sites from OpenStreetMap;
   encampment reports from the City of San Diego Get It Done open data, grouped into about 200 m hot spots;
   SNAP stores from the USDA Retailer Locator; licensed childcare centers from SANDAG; rent by ZIP from the
-  Zillow Observed Rent Index; HRSA community health center sites; SANDAG transit stops; optional rental listings from RentCast. Leftover posts are demo data unless
+  Zillow Observed Rent Index; HUD affordable housing (tax-credit, public housing and HUD-assisted properties); HRSA community health center sites; SANDAG transit stops; optional rental listings from RentCast. Leftover posts are demo data unless
   entered in the app.
 
 ### Definitions
